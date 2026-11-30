@@ -552,6 +552,7 @@
 97305,Fontana,Fraccionamiento,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/fontana
 97305,Gran San Pedro Cholul,Fraccionamiento,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/gran-san-pedro-cholul
 97305,Granjas Cholul,Colonia,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/granjas-cholul
+97305,Guadalupe (Cholul),Colonia,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/guadalupe-cholul
 97305,Jalapa,Fraccionamiento,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/jalapa
 97305,Julieta,Fraccionamiento,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/julieta
 97305,La Rua,Fraccionamiento,Mérida,Yucatán,,Urbano,https://postali.app/mx/yucatan/merida/la-rua
@@ -934,31 +935,35 @@
 97425,Yobaín,Pueblo,Yobaín,Yucatán,,Rural,https://postali.app/mx/yucatan/yobain/yobain
 97426,Chabihau,Pueblo,Yobaín,Yucatán,,Rural,https://postali.app/mx/yucatan/yobain/chabihau
 97430,El Roble,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/el-roble
+97430,La Arboleda,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/la-arboleda
 97430,Motul de Carrillo Puerto Centro,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/motul-de-carrillo-puerto-centro
 97430,Sambulá,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/sambula
+97430,San Antonio Dzinah,Rancho,Motul,Yucatán,Motul de Carrillo Puerto,Rural,https://postali.app/mx/yucatan/motul/san-antonio-dzinah
 97430,San Carlos,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/san-carlos
 97430,Santa Cruz Pachón,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/santa-cruz-pachon
-97432,Felipe Carrillo Puerto,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/felipe-carrillo-puerto
-97432,INFONAVIT,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/infonavit
+97432,Felipe Carrillo Puerto,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/felipe-carrillo-puerto
+97432,Felipe Carrillo Puerto,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/felipe-carrillo-puerto-97432
+97432,INFONAVIT,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/infonavit
 97432,Las Huertas,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/las-huertas
 97432,Londres,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/londres
 97432,Mario H Cuevas,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/mario-h-cuevas
 97432,Perla de La Costa,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/perla-de-la-costa
 97432,Puerta del Sol,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/puerta-del-sol
 97432,San Silverio,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/san-silverio
-97432,Vivah,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/vivah
+97432,VIVAH,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/vivah
 97433,San Juan,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/san-juan
 97433,Santiago Castillo,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/santiago-castillo
 97434,Edesio Carrillo,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/edesio-carrillo
 97434,La Herradura,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/la-herradura
 97434,Rinconada La Herradura,Fraccionamiento,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/rinconada-la-herradura
 97434,Rogelio Chalé,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/rogelio-chale
+97434,Sac Nicté,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/sac-nicte
 97434,San Roque,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Semiurbano,https://postali.app/mx/yucatan/motul/san-roque
 97434,Solidaridad,Colonia,Motul,Yucatán,Motul de Carrillo Puerto,Urbano,https://postali.app/mx/yucatan/motul/solidaridad
 97436,Sacapuc,Hacienda,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/sacapuc
 97436,Timul,Hacienda,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/timul
 97437,Kini,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kini
-97440,Kancabchen,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kancabchen
+97440,Kancabchén Ucí,Colonia,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kancabchen-uci
 97440,Komchén Martínez,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/komchen-martinez
 97440,San Pedro Chacabal,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/san-pedro-chacabal
 97440,Santa Teresa,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/santa-teresa
@@ -967,12 +972,11 @@
 97443,Tanya,Ranchería,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/tanya
 97444,Dzununcan,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/dzununcan
 97444,Kambul,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kambul
-97444,Kancabchén Uci,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kancabchen-uci
+97444,Kancabchén,Colonia,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kancabchen
 97444,Kaxatah,Ranchería,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kaxatah
 97444,Kopte,Ranchería,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/kopte
 97444,Mesatunich,Ranchería,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/mesatunich
 97444,San Pedro Camara,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/san-pedro-camara
-97445,San Antonio Dzinah,Rancho,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/san-antonio-dzinah
 97446,Sakolá,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/sakola
 97446,San José Hili,Pueblo,Motul,Yucatán,,Rural,https://postali.app/mx/yucatan/motul/san-jose-hili
 97450,Baca,Pueblo,Baca,Yucatán,,Rural,https://postali.app/mx/yucatan/baca/baca
@@ -1142,29 +1146,24 @@
 97694,Tibolon,Pueblo,Sotuta,Yucatán,,Rural,https://postali.app/mx/yucatan/sotuta/tibolon
 97695,Tabi,Pueblo,Sotuta,Yucatán,,Rural,https://postali.app/mx/yucatan/sotuta/tabi
 97697,Zavala,Pueblo,Sotuta,Yucatán,,Rural,https://postali.app/mx/yucatan/sotuta/zavala
-97700,Santa Cruz,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/santa-cruz
 97700,Tizimin Centro,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/tizimin-centro
 97702,8 Calles,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/8-calles
 97702,Aviación,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/aviacion
 97702,Benito Juárez,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/benito-juarez
 97702,Campestre San Francisco,Fraccionamiento,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/campestre-san-francisco
 97702,Comichén,Colonia,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/comichen
-97702,Fovissste,Fraccionamiento,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/fovissste
+97702,FOVISSSTE,Fraccionamiento,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/fovissste
 97702,Jacinto Canek,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/jacinto-canek
 97702,Justo Sierra,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/justo-sierra
 97702,Las Palmas,Fraccionamiento,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/las-palmas
 97702,Los Reyes,Fraccionamiento,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/los-reyes
-97702,Residencial Tizimín,Fraccionamiento,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/residencial-tizimin
 97702,San Martín,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/san-martin
 97702,Santa Maria,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/santa-maria
 97702,Villas Campestre,Fraccionamiento,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/villas-campestre
-97702,Viva,Fraccionamiento,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/viva
-97702,Zoológico,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/zoologico
-97703,Adolfo López Mateos,Colonia,Tizimín,Yucatán,Tizimín,Rural,https://postali.app/mx/yucatan/tizimin/adolfo-lopez-mateos
+97702,VIVAH,Fraccionamiento,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/vivah
 97703,Huayita,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/huayita
 97703,Los Reyes,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/los-reyes-97703
 97703,Lázaro Cárdenas,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/lazaro-cardenas
-97703,San Carlos,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/san-carlos
 97703,San José Nabalam,Colonia,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/san-jose-nabalam
 97703,Santo Domingo,Colonia,Tizimín,Yucatán,Tizimín,Semiurbano,https://postali.app/mx/yucatan/tizimin/santo-domingo
 97704,Adolfo López Mateos,Colonia,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/adolfo-lopez-mateos-97704
@@ -1173,90 +1172,92 @@
 97704,Santa Rosa de Lima,Colonia,Tizimín,Yucatán,Tizimín,Urbano,https://postali.app/mx/yucatan/tizimin/santa-rosa-de-lima
 97705,Chan San Antonio,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chan-san-antonio
 97705,Kikil,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/kikil
+97705,San Román,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-roman
 97705,Sucopó,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/sucopo
 97705,X-Pambihá,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/x-pambiha
 97705,Yokdzonot Meneses,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/yokdzonot-meneses
 97706,Bondzonot Número Dos,Rancho,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/bondzonot-numero-dos
 97706,Buena Esperanza,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/buena-esperanza
 97706,Chenkekén,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chenkeken
-97706,Chunsubul,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chunsubul
-97706,Dzadz Palma,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzadz-palma
-97706,Dzonot Box,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-box
-97706,Dzonot Tigre,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-tigre
-97706,Libre Unión,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/libre-union
-97706,San Antonio,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-antonio
-97706,San Román,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-roman
+97706,San Juan,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-juan
 97706,Santa Clara Dzibalkú,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-clara-dzibalku
+97706,Santa Cruz,Colonia,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-cruz
 97706,X-Cail,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/x-cail
 97706,X-Lal,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/x-lal
 97706,X-Panhatoro,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/x-panhatoro
 97706,Xkalax de Dzibalkú,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/xkalax-de-dzibalku
 97707,Benito Juárez,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/benito-juarez-97707
+97707,Chunsubul,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chunsubul
 97707,Dolores,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dolores
+97707,Dzadz Palma,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzadz-palma
+97707,Dzonot Box,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-box
 97707,Dzonot Carretero,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-carretero
 97707,El Cuyo,Hacienda,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/el-cuyo
-97707,Emiliano Zapata,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/emiliano-zapata
+97707,Libre Unión,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/libre-union
 97707,Moctezuma,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/moctezuma
+97707,San Antonio,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-antonio
 97707,San Francisco,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-francisco
-97707,San Juan,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-juan
+97707,San Lorenzo,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-lorenzo
+97707,San Pedro Sacboc,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-pedro-sacboc
 97707,Yohactún de Hidalgo,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/yohactun-de-hidalgo
+97710,Adolfo López Mateos,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/adolfo-lopez-mateos
+97710,Benito Juárez,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/benito-juarez-97710
 97710,Dzonot Aké,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-ake
+97710,Dzonot Tigre,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-tigre
 97710,El Ramonal,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/el-ramonal
+97710,Emiliano Zapata,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/emiliano-zapata
 97710,Felipe Carrillo Puerto Dos,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/felipe-carrillo-puerto-dos
+97710,Francisco Villa,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/francisco-villa
 97710,Kabichén,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/kabichen
 97710,La Sierra,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/la-sierra
 97710,Lázaro Cárdenas,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/lazaro-cardenas-97710
 97710,Orizaba,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/orizaba
+97710,Paraíso,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/paraiso
+97710,Rancho Grande,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/rancho-grande
 97710,San Enrique,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-enrique
 97710,San Isidro Chuncopó,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-isidro-chuncopo
+97710,San Juan,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-juan-97710
 97710,San Luis Tzuctuk,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-luis-tzuctuk
+97710,San Manuel,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-manuel
+97710,San Miguel,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-miguel
 97710,San Pedro Juárez,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-pedro-juarez
+97710,Santa Rosa,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-rosa
 97710,Teapa,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/teapa
 97710,Yaxchekú,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/yaxcheku
 97710,Yucatán,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/yucatan
 97712,Santa Rosa Concepción,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-rosa-concepcion
-97713,Benito Juárez,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/benito-juarez-97713
 97713,Cenote Azul,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/cenote-azul
 97713,La Libertad,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/la-libertad
-97713,Paraíso,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/paraiso
-97713,Rancho Grande,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/rancho-grande
 97713,Samaria,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/samaria
-97713,San Miguel,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-miguel
 97713,Santa Ana,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-ana
-97713,Santa Isabel,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-isabel
-97713,Santa Pilar,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-pilar
 97713,Santa Rosa y Anexas,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-rosa-y-anexas
-97714,San Pedro Sacboc,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-pedro-sacboc
+97714,Santa Isabel,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-isabel
 97714,Santa María,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-maria-97714
+97714,Santa Pilar,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-pilar
+97715,Adolfo López Mateos,Colonia,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/adolfo-lopez-mateos-97715
 97715,El Limonar,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/el-limonar
-97715,Francisco Villa,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/francisco-villa
 97715,Luis Rosado Vega,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/luis-rosado-vega
 97715,Manuel Cepeda Peraza,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/manuel-cepeda-peraza
 97715,Nuevo León,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/nuevo-leon
 97715,Nuevo Tezoco,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/nuevo-tezoco
+97715,Quintana,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/quintana
 97715,San Arturo,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-arturo
 97715,San Hipólito,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-hipolito
 97715,San Isidro,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-isidro
-97715,San Juan,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-juan-97715
 97715,San Pedro Bacab,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-pedro-bacab
 97715,Santa Clara,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-clara
 97715,Santa Elena,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-elena
 97715,Tres Marias,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/tres-marias
-97716,Adolfo López Mateos,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/adolfo-lopez-mateos-97716
 97716,Chan Tres Reyes,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chan-tres-reyes
 97716,El Edén (Yaxic),Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/el-eden-yaxic
 97716,Felipe Carrillo Puerto Número Uno,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/felipe-carrillo-puerto-numero-uno
 97716,La Esperanza,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/la-esperanza
 97716,Papoinah,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/papoinah
-97716,Quintana,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/quintana
 97716,San Isidro Kilómetro Catorce (San Isidro),Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-isidro-kilometro-catorce-san-isidro
 97716,San José Montecristo,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-jose-montecristo
-97716,San Manuel,Ranchería,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-manuel
-97716,Santa Rosa,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/santa-rosa
 97717,Chan Cenote,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/chan-cenote
 97717,Dzonot Mezo,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/dzonot-mezo
 97717,San Isidro Kancabdzonot,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-isidro-kancabdzonot
-97717,San Lorenzo,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-lorenzo
 97717,San Lorenzo Chiquilá,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/san-lorenzo-chiquila
 97717,Tixcancal,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/tixcancal
 97717,Trascorral,Pueblo,Tizimín,Yucatán,,Rural,https://postali.app/mx/yucatan/tizimin/trascorral
@@ -1641,37 +1642,38 @@
 97930,Sosa Duarte,Colonia,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/sosa-duarte
 97930,Trinidad,Colonia,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/trinidad
 97932,Xoy,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/xoy
-97933,Progresito,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/progresito
-97933,San Gregorio,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-gregorio
-97933,San Pedro,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-pedro
-97933,Temozon,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/temozon
+97933,San Miguel,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-miguel
+97933,Santa Cruz,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/santa-cruz
 97933,Tixhualactun,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/tixhualactun
 97934,Guadalupe,Rancho,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/guadalupe
+97934,Papacal,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/papacal
 97934,San Bernabe,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-bernabe
 97934,San Diego,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-diego
 97934,San Nicolás Yoactún,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-nicolas-yoactun
+97934,San Salvador,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-salvador
 97934,Xcabanchen,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/xcabanchen
 97935,Chan Calotmul,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/chan-calotmul
 97935,Dzonotchel,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/dzonotchel
-97935,Papacal,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/papacal
-97935,San Francisco,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-francisco-97935
+97935,Petulillo,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/petulillo
+97935,Progresito,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/progresito
+97935,San Gregorio,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-gregorio
 97935,San Mateo,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-mateo
-97935,Santa Cruz,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/santa-cruz
 97935,Santa Elena,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/santa-elena
 97936,Abal,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/abal
-97936,Kambul,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/kambul
 97936,La Esperanza,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/la-esperanza
-97936,Petulillo,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/petulillo
-97936,Polinkin,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/polinkin
 97936,San Dionisio,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-dionisio
-97936,San Sebastián,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-sebastian
 97937,Candelaria (San Pedro),Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/candelaria-san-pedro
 97937,Justicia Social,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/justicia-social
+97937,Kambul,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/kambul
 97937,Macmay,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/macmay
-97937,San Miguel,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-miguel
-97937,San Salvador,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-salvador
+97937,Polinkin,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/polinkin
+97937,San Francisco,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-francisco-97937
+97937,San Pedro,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-pedro
+97937,San Sebastián,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-sebastian
+97937,San Sebastián Yaxché,Ranchería,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/san-sebastian-yaxche
 97937,Santa Rosa,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/santa-rosa
 97937,Santa Ursula,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/santa-ursula
+97937,Temozon,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/temozon
 97937,Tobxila,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/tobxila
 97937,Trapiche,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/trapiche
 97937,Uitzina,Pueblo,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/uitzina
@@ -1698,28 +1700,28 @@
 97955,Chacsinkin,Pueblo,Chacsinkín,Yucatán,,Rural,https://postali.app/mx/yucatan/chacsinkin/chacsinkin
 97956,Xno-Huayab,Ranchería,Chacsinkín,Yucatán,,Rural,https://postali.app/mx/yucatan/chacsinkin/xno-huayab
 97957,Xbox,Pueblo,Chacsinkín,Yucatán,,Rural,https://postali.app/mx/yucatan/chacsinkin/xbox
+97960,El Mirador Guadalupano,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/el-mirador-guadalupano
+97960,Kakalná,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/kakalna
+97960,Lázaro Cárdenas,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/lazaro-cardenas
 97960,Tzucacab Centro,Colonia,Tzucacab,Yucatán,,Urbano,https://postali.app/mx/yucatan/tzucacab/tzucacab-centro
-97963,Dzi,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/dzi
-97963,Ekbalam,Ranchería,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/ekbalam
-97963,Kakalnah,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/kakalnah
-97963,Solidaridad,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/solidaridad
-97964,Bichcopo,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/bichcopo
-97964,Hobonil,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/hobonil
-97964,Noh-bec,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/noh-bec
-97964,Polhuaczil,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/polhuaczil
-97964,Sacbecan,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/sacbecan
+97963,Dzí,Colonia,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/dzi
+97963,Ek-Balam,Colonia,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/ek-balam
+97963,Unidad Frutícola Solidaridad,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/unidad-fruticola-solidaridad
+97964,Bichcopó,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/bichcopo
+97964,Noh-Bec,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/noh-bec
+97964,Polhuacxil,Colonia,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/polhuacxil
+97964,Sacbecán,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/sacbecan
 97965,Blanca Flor,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/blanca-flor
 97965,Corral,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/corral
 97965,El Escondido,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/el-escondido
+97965,San Isidro Huntura Dos,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/san-isidro-huntura-dos
 97965,Tigre Grande,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/tigre-grande
 97966,La Esperanza,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/la-esperanza
-97966,San Isidro Huntura Dos,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/san-isidro-huntura-dos
 97966,San Salvador Piste Akal,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/san-salvador-piste-akal
 97967,Caxaytuk,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/caxaytuk
-97967,Emiliano Zapata,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/emiliano-zapata
-97967,Lázaro Cárdenas,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/lazaro-cardenas
 97967,Thul,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/thul
 97969,Catmís,Pueblo,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/catmis
+97969,Hobonil,Rancho,Tzucacab,Yucatán,,Rural,https://postali.app/mx/yucatan/tzucacab/hobonil
 97970,Benito Juárez,Colonia,Tekax,Yucatán,,Urbano,https://postali.app/mx/yucatan/tekax/benito-juarez
 97970,Chobenche,Colonia,Tekax,Yucatán,,Urbano,https://postali.app/mx/yucatan/tekax/chobenche
 97970,Chunchucun,Colonia,Tekax,Yucatán,,Urbano,https://postali.app/mx/yucatan/tekax/chunchucun

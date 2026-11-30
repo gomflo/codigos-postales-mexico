@@ -110,7 +110,7 @@
 34100,Los Remedios,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/los-remedios
 34100,Rinconada San Javier,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/rinconada-san-javier
 34100,Villa Lomas,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/villa-lomas
-34103,Ampliación Tapias,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/ampliacion-tapias
+34103,Ampliación 15 de Mayo (La Curva),Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/ampliacion-15-de-mayo-la-curva
 34103,Campestre Los Pinos,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/campestre-los-pinos
 34103,FOS La Virgen,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/fos-la-virgen
 34104,Loma Dorada,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/loma-dorada
@@ -451,6 +451,8 @@
 34194,O DAM,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/o-dam
 34194,Rancho San Miguel,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/rancho-san-miguel
 34194,Real Campestre,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/real-campestre
+34194,Revueltas,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/revueltas
+34194,San Miguel,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-miguel-34194
 34194,San Vicente,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/san-vicente
 34194,Santa Anita,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/santa-anita
 34194,Valle de México,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/valle-de-mexico
@@ -475,7 +477,6 @@
 34198,La Casita,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-casita
 34198,La Ciénaga,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/la-cienaga
 34198,La Ciénaga II,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/la-cienaga-ii
-34198,Laura,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/laura
 34198,Los Betabeles,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/los-betabeles
 34198,Madrid,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/madrid
 34198,Marbella,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/marbella
@@ -751,34 +752,26 @@
 34304,Rancho Lorena,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-lorena
 34304,Rancho los Corrales,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-corrales
 34304,Rancho los Ángeles,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-angeles
-34304,Rancho María Esther,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-maria-esther
 34304,Rancho Santa Lucía,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-santa-lucia
 34304,Rancho Tierra Limpia,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-tierra-limpia
 34305,Calera,Colonia,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/calera
 34305,Cinco de Mayo,Pueblo,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/cinco-de-mayo
 34305,Durango (Presidente Guadalupe Victoria),Aeropuerto,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/durango-presidente-guadalupe-victoria
 34305,El Condado,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-condado
-34305,El Mezquite,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-mezquite
 34305,Fray Francisco Montes de Oca,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/fray-francisco-montes-de-oca
 34305,General Lázaro Cárdenas,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/general-lazaro-cardenas
 34305,Granjas del Río,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/granjas-del-rio
 34305,La Cruz (Sayula),Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-cruz-sayula
-34305,La Huerta,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-huerta-34305
-34305,La Picota,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-picota
-34305,Rancho el Tecolote,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-el-tecolote
-34305,Rancho Esperanza,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-esperanza
-34305,Rancho Hidalgo,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-hidalgo
-34305,Rancho Nuevo Monterrey,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-nuevo-monterrey
-34305,Rancho Ramos Vázquez,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-ramos-vazquez
+34305,María Esther,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/maria-esther
 34305,San Francisco,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-francisco
 34305,Santa Cruz del Río,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/santa-cruz-del-rio
-34305,Santa Rita,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/santa-rita
 34306,Antonio Castillo,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/antonio-castillo
 34306,Betania [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/betania-granja
 34306,Contreras,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/contreras
 34306,Cristóbal Colón,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/cristobal-colon-34306
 34306,Dos Arbolitos [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/dos-arbolitos-granja
 34306,El Peligro,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-peligro
+34306,El Tecolote,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-tecolote
 34306,El Tepetate,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-tepetate
 34306,Finca las Flores,Finca,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/finca-las-flores
 34306,Gas Plus,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/gas-plus
@@ -787,25 +780,29 @@
 34306,La Campana,Colonia,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/la-campana
 34306,La Campana,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-campana-34306
 34306,La Maroma [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-maroma-granja
+34306,La Picota,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-picota
 34306,Las Avestruces,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-avestruces
 34306,Las Gabrielas [Rancho],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-gabrielas-rancho
 34306,Las Minitas,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-minitas
 34306,Las Morenitas,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-morenitas
 34306,Los Arcos [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-arcos-granja
+34306,Nuevo Monterrey,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/nuevo-monterrey
 34306,Quince de Octubre,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/quince-de-octubre
-34306,Rancho Dalila,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-dalila
 34306,Rancho el Maguey,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-el-maguey
 34306,Rancho Huichapa,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-huichapa
 34306,Rancho la Presa de Navacoyán,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-la-presa-de-navacoyan
 34306,Rancho los Portales Cabalgantes,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-portales-cabalgantes
 34306,Rancho Nativitas,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-nativitas
 34306,San Carlos,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-carlos-34306
+34307,Dalila,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/dalila
 34307,Dolores Hidalgo,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/dolores-hidalgo
 34307,El Capitán,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-capitan
 34307,El Cielo,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/el-cielo
 34307,Gabino Santillán,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/gabino-santillan
 34307,Jovana [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/jovana-granja
 34307,La Nogalera,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-nogalera-34307
+34307,Las Cuadras Country Club,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-cuadras-country-club
+34307,Laura,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/laura
 34307,Martínez [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/martinez-granja
 34307,María Luisa [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/maria-luisa-granja
 34307,Rancho el Mezquite,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-el-mezquite
@@ -815,14 +812,11 @@
 34307,Rancho los Colorines,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-colorines
 34307,Rancho los Pelícanos,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-pelicanos
 34307,Residencial San Felipe,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/residencial-san-felipe
-34307,Revueltas [Rancho],Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/revueltas-rancho
 34307,Río Dorado,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/rio-dorado
-34307,San Miguel,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-miguel-34307
 34307,Villa Italiana Residencial,Fraccionamiento,Durango,Durango,,Urbano,https://postali.app/mx/durango/durango/villa-italiana-residencial
 34308,Alejandra,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/alejandra-34308
 34308,Cristy [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/cristy-granja
 34308,El Rosario [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-rosario-granja
-34308,Las Cuadras Country Club,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-cuadras-country-club
 34308,Potrero el Refugio,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/potrero-el-refugio
 34308,Reserva Icandria,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/reserva-icandria
 34308,San Miguel [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-miguel-granja
@@ -830,16 +824,21 @@
 34310,Belisario Domínguez,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/belisario-dominguez
 34310,Cinco de Febrero,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/cinco-de-febrero
 34310,El Arenal (San Jerónimo),Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-arenal-san-jeronimo
+34310,El Mezquite,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-mezquite
+34310,Esperanza,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/esperanza-34310
 34310,Francisco Villa Nuevo,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/francisco-villa-nuevo
 34310,Francisco Villa Viejo,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/francisco-villa-viejo
 34310,Hidalgo,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/hidalgo
+34310,Hidalgo,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/hidalgo-34310
+34310,La Huerta,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-huerta-34310
+34310,Ramos Vázquez,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/ramos-vazquez
 34310,Rancho los Pinos,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-los-pinos
-34313,Rancho Chapultepec,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-chapultepec
+34310,Santa Rita,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/santa-rita
+34314,El Asturiano,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-asturiano
+34314,La Pila,Hacienda,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-pila
 34314,Las Huertas,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-huertas-34314
 34314,Metates,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/metates
 34314,Rancho Tinajas,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-tinajas
-34316,El Asturiano,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-asturiano
-34316,La Pila,Hacienda,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-pila
 34317,Héroe de Nacozari,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/heroe-de-nacozari
 34317,Independencia y Libertad,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/independencia-y-libertad
 34317,Primero de Mayo,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/primero-de-mayo
@@ -854,7 +853,6 @@
 34323,Antonio Gaxiola (La Carreta),Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/antonio-gaxiola-la-carreta
 34323,José Refugio Salcido,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/jose-refugio-salcido
 34323,Juan Aldama,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/juan-aldama
-34323,Los Membrillos,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-membrillos
 34323,Parras de la Fuente,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/parras-de-la-fuente
 34323,Rancho la Galera,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-la-galera
 34324,Balleza (José Irigoyen),Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/balleza-jose-irigoyen
@@ -864,6 +862,7 @@
 34324,Los 3 Potrillos,Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-3-potrillos
 34324,Los Arcos del Vergel [Rancho],Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-arcos-del-vergel-rancho
 34324,Los Duraznos,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-duraznos-34324
+34324,Los Membrillos,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-membrillos
 34324,Minerva,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/minerva
 34324,Parque Industrial Ladrillero,Zona industrial,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/parque-industrial-ladrillero
 34324,Plan de Ayala,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/plan-de-ayala
@@ -921,6 +920,7 @@
 34360,Corral de Barranco,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/corral-de-barranco
 34360,General Domingo Arrieta (Pastores),Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/general-domingo-arrieta-pastores
 34360,Presitas,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/presitas
+34360,San Gabriel,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-gabriel-34360
 34363,Banderas del Águila,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/banderas-del-aguila
 34364,Unidos Venceremos,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/unidos-venceremos
 34365,Los Yesqueros,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-yesqueros
@@ -976,6 +976,7 @@
 34393,Rancho el Pilón,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-el-pilon
 34393,San José del Molino,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-jose-del-molino
 34394,Campestre las Granjas Uno,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/campestre-las-granjas-uno
+34394,Los Altares (La Casa Blanca),Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-altares-la-casa-blanca
 34394,Los Cedros,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-cedros
 34394,Rancho el Paraíso,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-el-paraiso-34394
 34394,San Miguel de Casa Blanca 2,Fraccionamiento,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-miguel-de-casa-blanca-2
@@ -985,9 +986,9 @@
 34395,La Joya,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-joya-34395
 34395,La Perla (Salcido),Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/la-perla-salcido
 34395,Las Maravillas (Magueycitos),Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/las-maravillas-magueycitos
-34395,Los Altares (La Casa Blanca),Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/los-altares-la-casa-blanca
 34395,Rancho Corral de Piedra (Postes Negros),Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-corral-de-piedra-postes-negros
 34395,Rancho la Joya,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/rancho-la-joya
+34397,Chapultepec,Rancho,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/chapultepec-34397
 34397,General Carlos Real,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/general-carlos-real
 34397,Hacienda el Chorro,Hacienda,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/hacienda-el-chorro
 34397,José María Morelos,Colonia,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/jose-maria-morelos
@@ -1147,6 +1148,7 @@
 34430,Esfuerzos Unidos,Pueblo,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/esfuerzos-unidos
 34430,Guillermo Prieto,Pueblo,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/guillermo-prieto
 34430,Hamburgo,Colonia,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/hamburgo
+34430,La Cruz (Treinta y Tres),Colonia,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/la-cruz-treinta-y-tres
 34430,Los Alisos,Ranchería,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/los-alisos
 34430,Nueva Esperanza (Cuernavaca),Colonia,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/nueva-esperanza-cuernavaca
 34430,Rancho Cuernavaca,Ranchería,Nuevo Ideal,Durango,,Rural,https://postali.app/mx/durango/nuevo-ideal/rancho-cuernavaca
@@ -5622,6 +5624,7 @@
 35159,Las Huertas,Fraccionamiento,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/las-huertas
 35159,Los Molinos,Fraccionamiento,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/los-molinos
 35159,Los Pinos,Fraccionamiento,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/los-pinos
+35159,Los Portales,Fraccionamiento,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/los-portales
 35159,Los Ángeles,Colonia,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/los-angeles
 35159,Nogales,Colonia,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/nogales
 35159,Nueva Vizcaya,Fraccionamiento,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/nueva-vizcaya
@@ -7085,7 +7088,7 @@
 35896,La Tinajita,Ranchería,Santa Clara,Durango,,Rural,https://postali.app/mx/durango/santa-clara/la-tinajita
 35900,San Juan de Guadalupe,Pueblo,San Juan de Guadalupe,Durango,,Urbano,https://postali.app/mx/durango/san-juan-de-guadalupe/san-juan-de-guadalupe
 35901,Lázaro Cárdenas (El Zacate),Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/lazaro-cardenas-el-zacate
-35901,San José de Barrones,Pueblo,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/san-jose-de-barrones
+35901,San José de Barrones,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/san-jose-de-barrones
 35903,El Sulfato,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/el-sulfato
 35903,Los Esquiveles,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/los-esquiveles
 35904,Santo Niño,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/santo-nino
@@ -7096,17 +7099,17 @@
 35917,El Pavo (Mineral el Diez),Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/el-pavo-mineral-el-diez
 35917,Los Tenamastes,Rancho,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/los-tenamastes
 35920,Estación Symon,Paraje,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/estacion-symon
-35922,Estación Rivas,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/estacion-rivas
+35922,Estación Rivas,Rancho,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/estacion-rivas
 35923,Guadalupito,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/guadalupito
 35925,San Antonio de la Laguna,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/san-antonio-de-la-laguna
 35930,Loma Alta,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/loma-alta
 35937,Nueva Reforma,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/nueva-reforma
 35938,Agua Nueva,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/agua-nueva
 35938,La Escalera,Ejido,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/la-escalera
-35940,Santa Cruz del Orégano (El Orégano),Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/santa-cruz-del-oregano-el-oregano
+35940,Santa Cruz del Orégano (El Orégano),Colonia,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/santa-cruz-del-oregano-el-oregano
 35942,Cipriano,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/cipriano
 35942,El Zorrillo,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/el-zorrillo
-35942,Vicente Guerrero (Siete Zacates),Pueblo,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/vicente-guerrero-siete-zacates
+35942,Vicente Guerrero (Siete Zacates),Colonia,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/vicente-guerrero-siete-zacates
 35944,Magallanes,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/magallanes
 35944,Palmas Verdes,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/palmas-verdes
 35945,El Puerto de la Palma,Ranchería,San Juan de Guadalupe,Durango,,Rural,https://postali.app/mx/durango/san-juan-de-guadalupe/el-puerto-de-la-palma

@@ -62,7 +62,7 @@ Conteos actuales (se regeneran en cada actualización):
 <!-- conteos:inicio -->
 | País | Archivo | Filas | Códigos postales | Municipios | Última actualización |
 |---|---|---:|---:|---:|---|
-| México | `data/mx/codigos-postales.csv` | 159,493 | 31,868 | 2,478 | 2026-11-16 |
+| México | `data/mx/codigos-postales.csv` | 159,527 | 31,860 | 2,478 | 2026-11-30 |
 | Colombia | `data/co/codigos-postales.csv` | 3,681 | 3,681 | 1,122 | 2026-09-27 |
 | España | `data/es/codigos-postales.csv` | 37,867 | 11,150 | 6,706 | 2026-09-27 |
 <!-- conteos:fin -->
