@@ -19,7 +19,7 @@
 28017,Lomas Verdes,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/lomas-verdes
 28017,Parque Royal,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/parque-royal
 28017,Paseo de la Cantera,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/paseo-de-la-cantera
-28017,Paseo de la Hacienda,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/paseo-de-la-hacienda
+28017,Paseos de la Hacienda,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/paseos-de-la-hacienda
 28017,Privada San Rafael,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/privada-san-rafael
 28017,Punta Norte,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/punta-norte
 28017,Residencial Esmeralda,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-esmeralda
@@ -30,10 +30,10 @@
 28017,Residencial Real Santa Bárbara,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-real-santa-barbara
 28017,Residencial Romanza,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-romanza
 28017,Residencial Santa Bárbara,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-santa-barbara
+28017,Residencial Santa Gertrudis,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-santa-gertrudis
 28017,Residencial Valle Verde,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-valle-verde
 28017,Residencial Victoria,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/residencial-victoria
 28017,Rincón del Colibrí,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/rincon-del-colibri
-28017,Santa Gertrudis,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/santa-gertrudis
 28017,Villanova,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/villanova
 28017,Villas Colinas,Condominio,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/villas-colinas
 28018,El Diezmo,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/el-diezmo
@@ -91,6 +91,7 @@
 28047,Villa de los Pinos,Fraccionamiento,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/villa-de-los-pinos
 28048,Cardona,Ejido,Colima,Colima,,Rural,https://postali.app/mx/colima/colima/cardona
 28048,Cuauhtémoc,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/cuauhtemoc
+28048,El Paraíso,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/el-paraiso
 28048,El Pedregal,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/el-pedregal
 28048,Gustavo Vázquez Montes,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/gustavo-vazquez-montes
 28048,Ignacio Zaragoza,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/ignacio-zaragoza
@@ -107,7 +108,6 @@
 28048,Moctezuma,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/moctezuma
 28048,Nuevo Milenio,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/nuevo-milenio
 28048,Nuevo Paraíso,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/nuevo-paraiso
-28048,Paraíso,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/paraiso
 28048,San José Sur,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/san-jose-sur
 28048,San Rafael,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/san-rafael
 28048,Santa Amalia,Colonia,Colima,Colima,Colima,Urbano,https://postali.app/mx/colima/colima/santa-amalia
@@ -416,13 +416,13 @@
 28466,Colomitos,Ranchería,Comala,Colima,,Rural,https://postali.app/mx/colima/comala/colomitos
 28466,El Remudadero,Ranchería,Comala,Colima,,Rural,https://postali.app/mx/colima/comala/el-remudadero
 28466,Los Colomos,Ranchería,Comala,Colima,,Rural,https://postali.app/mx/colima/comala/los-colomos
-28500,Cuauhtémoc,Pueblo,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/cuauhtemoc
+28500,Cuauhtémoc Centro,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/cuauhtemoc-centro
 28500,El Toreo,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/el-toreo
 28504,Campestre San Jerónimo,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/campestre-san-jeronimo
 28504,Griselda Álvarez Ponce de León,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/griselda-alvarez-ponce-de-leon
 28504,La Cayetana,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-cayetana
 28504,La Escaramuza,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-escaramuza
-28504,La Escondida,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-escondida
+28504,La Escobera,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-escobera
 28504,La Mojonera,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-mojonera
 28504,La Presa,Colonia,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/la-presa
 28504,Lomas Santa Cruz,Fraccionamiento,Cuauhtémoc,Colima,,Urbano,https://postali.app/mx/colima/cuauhtemoc/lomas-santa-cruz

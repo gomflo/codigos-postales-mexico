@@ -334,6 +334,7 @@
 50260,La Rivera,Fraccionamiento,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/la-rivera
 50260,Miramonte,Fraccionamiento,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/miramonte
 50260,Paseos del Valle,Fraccionamiento,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/paseos-del-valle
+50260,Tossá,Condominio,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/tossa
 50260,Victoria Residencial,Condominio,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/victoria-residencial
 50260,Villas Fontana,Fraccionamiento,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/villas-fontana
 50260,Villas Santa Esther,Fraccionamiento,Toluca,México,,Urbano,https://postali.app/mx/estado-de-mexico/toluca/villas-santa-esther
@@ -771,7 +772,7 @@
 50495,Manto del Río,Pueblo,Atlacomulco,México,,Rural,https://postali.app/mx/estado-de-mexico/atlacomulco/manto-del-rio-50495
 50496,San José Toxi,Pueblo,Atlacomulco,México,,Rural,https://postali.app/mx/estado-de-mexico/atlacomulco/san-jose-toxi
 50497,San Jerónimo de los Jarros,Pueblo,Atlacomulco,México,,Rural,https://postali.app/mx/estado-de-mexico/atlacomulco/san-jeronimo-de-los-jarros
-50500,San Andrés Timilpan,Pueblo,Timilpan,México,,Urbano,https://postali.app/mx/estado-de-mexico/timilpan/san-andres-timilpan
+50500,San Andrés Timilpan Centro,Colonia,Timilpan,México,,Urbano,https://postali.app/mx/estado-de-mexico/timilpan/san-andres-timilpan-centro
 50503,M Bodo,Barrio,Timilpan,México,,Urbano,https://postali.app/mx/estado-de-mexico/timilpan/m-bodo
 50503,N Teje,Barrio,Timilpan,México,,Urbano,https://postali.app/mx/estado-de-mexico/timilpan/n-teje
 50503,N Zititi,Barrio,Timilpan,México,,Urbano,https://postali.app/mx/estado-de-mexico/timilpan/n-zititi
@@ -3580,6 +3581,7 @@
 52226,Residencial Valle de las Fuentes,Fraccionamiento,Calimaya,México,,Rural,https://postali.app/mx/estado-de-mexico/calimaya/residencial-valle-de-las-fuentes
 52226,Villas de San Fernando,Fraccionamiento,Calimaya,México,,Urbano,https://postali.app/mx/estado-de-mexico/calimaya/villas-de-san-fernando
 52226,Vistahermosa (Rancho los Jardines),Ranchería,Calimaya,México,,Rural,https://postali.app/mx/estado-de-mexico/calimaya/vistahermosa-rancho-los-jardines
+52226,Vonetto Quercia,Condominio,Calimaya,México,,Rural,https://postali.app/mx/estado-de-mexico/calimaya/vonetto-quercia
 52227,Hacienda de las Fuentes,Fraccionamiento,Calimaya,México,,Rural,https://postali.app/mx/estado-de-mexico/calimaya/hacienda-de-las-fuentes
 52227,Lomas Virreyes,Fraccionamiento,Calimaya,México,,Rural,https://postali.app/mx/estado-de-mexico/calimaya/lomas-virreyes
 52227,Villas del Campo,Fraccionamiento,Calimaya,México,,Urbano,https://postali.app/mx/estado-de-mexico/calimaya/villas-del-campo
@@ -7944,7 +7946,7 @@
 56620,Llanos San Juan de Dios,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/llanos-san-juan-de-dios
 56620,Lomas de San Pablo,Barrio,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/lomas-de-san-pablo
 56620,Los Arenales,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/los-arenales
-56620,Margarita Morán,Colonia,Chalco,México,,Rural,https://postali.app/mx/estado-de-mexico/chalco/margarita-moran
+56620,Margarita Morán,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Rural,https://postali.app/mx/estado-de-mexico/chalco/margarita-moran
 56620,Michoacana,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/michoacana
 56620,San José,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/san-jose
 56620,San José Axalco,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Rural,https://postali.app/mx/estado-de-mexico/chalco/san-jose-axalco
@@ -7952,7 +7954,7 @@
 56623,Camino al Monte,Ranchería,Chalco,México,Chalco de Díaz Covarrubias,Rural,https://postali.app/mx/estado-de-mexico/chalco/camino-al-monte
 56623,Rancho Nuevo,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Rural,https://postali.app/mx/estado-de-mexico/chalco/rancho-nuevo
 56623,Rancho Nuevo San Miguel,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/rancho-nuevo-san-miguel
-56623,Rancho San Miguel,Colonia,Chalco,México,,Urbano,https://postali.app/mx/estado-de-mexico/chalco/rancho-san-miguel
+56623,Rancho San Miguel,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/rancho-san-miguel
 56623,Santa Catarina Ayotzingo,Pueblo,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/santa-catarina-ayotzingo
 56624,Caserío de Cortés,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Rural,https://postali.app/mx/estado-de-mexico/chalco/caserio-de-cortes
 56624,Las Nieves,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/las-nieves
@@ -7962,7 +7964,7 @@
 56625,Independencia Chimalpa,Colonia,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/independencia-chimalpa
 56625,Iztac II,Fraccionamiento,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/iztac-ii
 56625,Iztac III,Fraccionamiento,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/iztac-iii
-56625,Iztac IV,Conjunto habitacional,Chalco,México,,Urbano,https://postali.app/mx/estado-de-mexico/chalco/iztac-iv
+56625,Iztac IV,Conjunto habitacional,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/iztac-iv
 56625,Residencial Iztac,Fraccionamiento,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/residencial-iztac
 56625,San Lorenzo Chimalpa,Pueblo,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/san-lorenzo-chimalpa
 56625,San Martín Xico Nuevo,Pueblo,Chalco,México,Chalco de Díaz Covarrubias,Urbano,https://postali.app/mx/estado-de-mexico/chalco/san-martin-xico-nuevo

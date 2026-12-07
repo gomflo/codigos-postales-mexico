@@ -2,13 +2,13 @@
   "fuente": "https://postali.app",
   "paises": {
     "mx": {
-      "filas": 159527,
-      "codigos_postales": 31860,
+      "filas": 159589,
+      "codigos_postales": 31852,
       "municipios": 2478,
       "nivel1": 32,
-      "sha256": "907bea66dd135ae718621d1b68315f51106c4f625c1f6e84fdf0d8db2b00fb96",
-      "bytes": 20807360,
-      "actualizado": "2026-11-30",
+      "sha256": "0bd5ff6187210e33dc8a4136649d7dcda687c93e8505ed326213b9773e7e0e41",
+      "bytes": 20814229,
+      "actualizado": "2026-12-07",
       "origen": "https://postali.app/mx/datos/codigos-postales.csv"
     },
     "co": {
