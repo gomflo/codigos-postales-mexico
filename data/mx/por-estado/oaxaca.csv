@@ -6591,6 +6591,7 @@
 71510,La Luz,Fraccionamiento,Ocotlán de Morelos,Oaxaca,Ocotlán de Morelos,Urbano,https://postali.app/mx/oaxaca/ocotlan-de-morelos/la-luz
 71510,La Tortolita,Colonia,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/la-tortolita
 71510,Lachilagua,Colonia,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/lachilagua
+71510,Las Flores,Ranchería,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/las-flores
 71510,Loma Grande,Colonia,Ocotlán de Morelos,Oaxaca,Ocotlán de Morelos,Urbano,https://postali.app/mx/oaxaca/ocotlan-de-morelos/loma-grande
 71510,Los Amador,Rancho,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/los-amador
 71510,Los Ocotes,Fraccionamiento,Ocotlán de Morelos,Oaxaca,Ocotlán de Morelos,Urbano,https://postali.app/mx/oaxaca/ocotlan-de-morelos/los-ocotes
@@ -6612,7 +6613,6 @@
 71514,San Isidro,Ranchería,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/san-isidro
 71514,Sitio de Santiago,Ranchería,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/sitio-de-santiago
 71515,Buenavista,Ranchería,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/buenavista
-71515,Las Flores,Ranchería,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/las-flores
 71515,San Felipe Apóstol,Colonia,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/san-felipe-apostol
 71515,Tejas de Morelos,Colonia,Ocotlán de Morelos,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ocotlan-de-morelos/tejas-de-morelos
 71516,San Isidro Zegache,Ranchería,Santa Ana Zegache,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-ana-zegache/san-isidro-zegache
@@ -6930,11 +6930,11 @@
 71744,San José Yutatuyaa,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-jose-yutatuyaa
 71747,San Marcos el Coyul,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-marcos-el-coyul
 71747,Yuntandayu,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/yuntandayu
+71750,Chiminitió,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/chiminitio
 71750,Hierba Santa,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/hierba-santa
 71750,Pinotepa de Don Luis,Pueblo,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/pinotepa-de-don-luis
 71755,La Palma,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/la-palma
 71756,Arroyo del Pote (Yutandiutu),Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/arroyo-del-pote-yutandiutu
-71756,Chiminitió,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/chiminitio
 71757,Yucuchá,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/yucucha
 71760,San Lorenzo,Pueblo,San Lorenzo,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-lorenzo/san-lorenzo
 71760,San Miguel Tetepelcingo,Ranchería,San Lorenzo,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-lorenzo/san-miguel-tetepelcingo
@@ -6955,7 +6955,6 @@
 71771,Rancho Viejo,Ranchería,San Andrés Huaxpaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-andres-huaxpaltepec/rancho-viejo
 71777,Cubitán de Dolores,Ranchería,San Andrés Huaxpaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-andres-huaxpaltepec/cubitan-de-dolores
 71780,Santa Catarina Mechoacán,Pueblo,Santa Catarina Mechoacán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-catarina-mechoacan/santa-catarina-mechoacan
-71784,El Ocotillo,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/el-ocotillo
 71784,La Cumbre,Pueblo,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/la-cumbre
 71784,La Soledad Carrizo,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/la-soledad-carrizo
 71784,San Isidro del Parral,Pueblo,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/san-isidro-del-parral
@@ -6964,6 +6963,7 @@
 71785,Santiago Tetepec,Pueblo,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/santiago-tetepec
 71786,Ocotlán de Juárez,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/ocotlan-de-juarez
 71787,El Ocote,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/el-ocote
+71787,El Ocotillo,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/el-ocotillo
 71788,El Rosario,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/el-rosario
 71789,Guadalupe del Tambor,Ranchería,Santiago Tetepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tetepec/guadalupe-del-tambor
 71790,José María Morelos,Ranchería,Santa María Huazolotitlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-huazolotitlan/jose-maria-morelos

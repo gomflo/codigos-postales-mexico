@@ -5195,6 +5195,7 @@
 35015,Villas San Antonio,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/villas-san-antonio
 35016,Casa Blanca,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/casa-blanca
 35016,El Centenario,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/el-centenario
+35016,El Fénix,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-fenix-35016
 35016,El Fénix,Ejido,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/el-fenix
 35016,Leticia Herrera,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/leticia-herrera
 35016,María Inés Mata de Rendón,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/maria-ines-mata-de-rendon
@@ -5245,6 +5246,7 @@
 35029,El Refugio,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/el-refugio
 35029,Las Carmelitas,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/las-carmelitas
 35029,Nogalera Residencial,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/nogalera-residencial
+35029,Nuevo Gómez,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/nuevo-gomez-35029
 35029,Nuevo Refugio,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/nuevo-refugio
 35029,Quintas las Noas,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/quintas-las-noas
 35029,Santa Sofia,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/santa-sofia
@@ -5356,7 +5358,11 @@
 35090,San Patricio,Fraccionamiento,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/san-patricio
 35099,Benito Juárez,Colonia,Gómez Palacio,Durango,Gómez Palacio,Urbano,https://postali.app/mx/durango/gomez-palacio/benito-juarez
 35100,Dinamita,Pueblo,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/dinamita
+35100,El Carmen,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-carmen
+35100,El Trébol,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-trebol
+35100,Las Palmas,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-palmas
 35100,Puente de la Torreña,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/puente-de-la-torrena
+35100,Sierra Hermosa,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/sierra-hermosa
 35101,CEFERESO Número 14,Equipamiento,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/cefereso-numero-14
 35101,Seis de Octubre,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/seis-de-octubre
 35102,José María Morelos y Pavón,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jose-maria-morelos-y-pavon
@@ -5367,7 +5373,6 @@
 35103,Providencia,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/providencia
 35103,Santa Clara,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-clara
 35104,El Manantial,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-manantial-35104
-35104,La Paz,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-paz
 35104,Lázaro Cárdenas,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/lazaro-cardenas-35104
 35105,Brittingham,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/brittingham-35105
 35105,Poanas,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/poanas
@@ -5378,13 +5383,10 @@
 35106,San José,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-jose
 35107,América Uno,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/america-uno
 35107,Numancia,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/numancia
-35108,El Carmen,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-carmen
-35108,El Trébol,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-trebol
 35108,Las Lechuzas (Las Brujas),Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-lechuzas-las-brujas
-35108,Sierra Hermosa,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/sierra-hermosa
 35109,El Garcés,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-garces
 35109,El Solito,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-solito
-35109,Las Palmas,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-palmas
+35109,Establera San Francisco,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/establera-san-francisco
 35109,Transporte Dos,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/transporte-dos
 35110,California,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/california
 35110,Villa Gregorio García,Pueblo,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/villa-gregorio-garcia
@@ -5392,10 +5394,12 @@
 35111,Eureka de Media Luna (Eureka),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/eureka-de-media-luna-eureka
 35111,Glorieta,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/glorieta
 35111,Huitrón,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/huitron
+35111,Jerusalén,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jerusalen-35111
 35111,Jiménez (Jiménez Uno),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jimenez-jimenez-uno
 35111,Jiménez 2-A (El Arenal),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jimenez-2-a-el-arenal
 35111,La Fortuna,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-fortuna
 35111,Las Virginias,Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-virginias
+35111,Los Ángeles,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/los-angeles
 35111,Noria de Jiménez Dos,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/noria-de-jimenez-dos
 35111,San Alberto,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-alberto-35111
 35111,Venecia,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/venecia
@@ -5409,8 +5413,6 @@
 35112,Nuevo Barro,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/nuevo-barro
 35113,El Recuerdo,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-recuerdo
 35113,Francisco Villa,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/francisco-villa-35113
-35113,Jerusalén,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jerusalen-35113
-35113,Los Ángeles,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/los-angeles
 35114,Chihuahuita (Chihuahuita Nuevo),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/chihuahuita-chihuahuita-nuevo
 35114,El Retoño,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-retono
 35114,Noria Gregorio García,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/noria-gregorio-garcia
@@ -5418,9 +5420,10 @@
 35115,El Paraíso,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-paraiso-35115
 35115,La Vega,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-vega
 35115,Las Macitas,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-macitas
+35115,Paraíso Sector 3 (La Tijera),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/paraiso-sector-3-la-tijera
+35117,El Quemado,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-quemado-35117
 35117,Noria Sector Veintitrés,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/noria-sector-veintitres
 35117,Rincón de Santa Cruz,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/rincon-de-santa-cruz
-35117,Santa Cruz,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-cruz
 35118,Chihuahuita (Chihuahuita Viejo),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/chihuahuita-chihuahuita-viejo
 35118,El Quemado,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-quemado
 35118,Estación el Compás,Paraje,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/estacion-el-compas
@@ -5428,37 +5431,34 @@
 35118,San Felipe,Ejido,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/san-felipe
 35118,San Isidro,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-isidro-35118
 35119,El Compás,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-compas
-35119,El Quemado,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-quemado-35119
 35119,La Flor,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-flor
 35119,La Revancha,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-revancha
 35119,San Felipe,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-felipe-35119
 35119,Santa Cruz Luján,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-cruz-lujan
-35120,Agrícola la Popular,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/agricola-la-popular
 35120,El Vergel,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-vergel
 35120,Esmeralda,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/esmeralda
-35120,Gordo,Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/gordo
 35120,La Luz,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-luz
-35120,Paraíso Sector 3 (La Tijera),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/paraiso-sector-3-la-tijera
 35120,Pastor Rouaix (Jaboncillo),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/pastor-rouaix-jaboncillo
 35120,Pastor Rouaix (Pénjamo),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/pastor-rouaix-penjamo
 35120,Pequeña Propiedad California,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/pequena-propiedad-california
 35120,San Luis (Granja Ríos),Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-luis-granja-rios
-35120,Trece de Marzo,Ranchería,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/trece-de-marzo
+35120,San Martín,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-martin
 35121,Arcinas,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/arcinas
+35121,Gordo,Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/gordo
 35123,La Estrella,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-estrella
 35123,La Magdalena (Fresnedo),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-magdalena-fresnedo
 35123,Palo Blanco,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/palo-blanco
-35123,Santa María,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-maria
 35125,Acapulco,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/acapulco
 35125,Grupo Solidario Pamplona (Granja Hidalgo),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/grupo-solidario-pamplona-granja-hidalgo
 35125,Jericó,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jerico
+35125,La Paz,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-paz
 35125,La Rosita (Progreso Chiquito),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-rosita-progreso-chiquito
 35127,El Consuelo,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-consuelo-35127
-35127,San Martín,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-martin
-35128,Amparo,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/amparo
+35128,Agrícola la Popular,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/agricola-la-popular
 35128,Bethel,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/bethel
 35128,Chávez,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/chavez
 35128,El Chorizo (Familia Torres),Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-chorizo-familia-torres
+35128,El Refugio,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-refugio-35128
 35128,El Vergelito,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-vergelito
 35128,Eucaliptos,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/eucaliptos
 35128,Los Eucaliptos,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/los-eucaliptos
@@ -5468,38 +5468,44 @@
 35128,San Aurelio,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-aurelio
 35128,Santa Gertrudis,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-gertrudis
 35128,Tajo Viejo,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/tajo-viejo
+35128,Trece de Marzo,Ranchería,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/trece-de-marzo
 35128,Vázquez,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/vazquez
 35129,La Tehua,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-tehua
+35130,Amparo,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/amparo
 35130,La Popular,Colonia,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/la-popular
 35132,Cuatro de Diciembre (Sagundo),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/cuatro-de-diciembre-sagundo
 35132,La Aurora,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-aurora
 35132,Las Playas,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/las-playas
 35132,San Roque,Pueblo,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-roque
-35133,Ana,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/ana
+35132,Santa Cruz,Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-cruz
 35133,El Pilar,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-pilar
 35133,La Risueña,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-risuena
 35133,Los Órganos (La Gloria),Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/los-organos-la-gloria
 35133,Pastor Rouaix,Colonia,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/pastor-rouaix
 35134,El Junco,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-junco
-35134,Ideal,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/ideal
 35134,La Plata,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-plata
 35134,La Platilla (La Nueva) [Nuevo Centro de Población],Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-platilla-la-nueva-nuevo-centro-de-poblacion
 35134,Manila,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/manila
-35135,El Fénix,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-fenix-35135
+35134,Rosalba,Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/rosalba
+35135,Ana,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/ana
 35135,El Triunfo,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-triunfo
+35135,Ideal,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/ideal
 35135,Jolo (Diecinueve de Octubre),Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/jolo-diecinueve-de-octubre
 35135,La Competencia,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-competencia
 35136,Bucareli,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/bucareli
 35136,La Pequeña Santana,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-pequena-santana
 35136,Noé,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/noe
-35136,Rosalba,Rancho,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/rosalba
 35137,Buendía,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/buendia
 35137,El Rocío,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-rocio
 35137,María Antonieta,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/maria-antonieta
+35137,Santa María,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/santa-maria
 35137,Seis de Julio (Nuevo Noé),Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/seis-de-julio-nuevo-noe
 35137,Vilma Ale de Herrera (Las Cuadritas),Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/vilma-ale-de-herrera-las-cuadritas
 35138,San Ramón,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-ramon
+35138,San Ramón,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-ramon-35138
+35139,La Herradura,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-herradura-35139
 35139,Nazas (Las Lagartijas),Barrio,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/nazas-las-lagartijas
+35139,Sepúlveda,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/sepulveda
 35139,Vicente Nava,Ejido,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/vicente-nava
 35140,Altozano la Nueva Laguna,Fraccionamiento,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/altozano-la-nueva-laguna
 35140,Aquiles Serdán,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/aquiles-serdan
@@ -5508,22 +5514,16 @@
 35140,El Celo,Ranchería,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-celo
 35140,La Cava,Fraccionamiento,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/la-cava
 35140,La Gran Vinícola,Fraccionamiento,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/la-gran-vinicola
-35140,La Herradura,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/la-herradura-35140
 35140,Las Huertas,Ejido,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/las-huertas
 35140,Nextlalpan,Granja,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/nextlalpan
 35140,Parque Industrial Santa Rita,Zona industrial,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/parque-industrial-santa-rita
 35140,San José de Viñedo,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-jose-de-vinedo
 35140,San Sebastián,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-sebastian
-35140,Sepúlveda,Granja,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/sepulveda
 35140,Transporte,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/transporte
 35140,Urbi Villa del Cedro,Fraccionamiento,Gómez Palacio,Durango,,Urbano,https://postali.app/mx/durango/gomez-palacio/urbi-villa-del-cedro
 35141,El Castillo,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-castillo
 35141,Estación Viñedo,Paraje,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/estacion-vinedo
 35143,Bella Unión,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/bella-union
-35144,San Ramón,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/san-ramon-35144
-35146,El Refugio,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/el-refugio-35146
-35146,Establera San Francisco,Colonia,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/establera-san-francisco
-35146,Nuevo Gómez,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/nuevo-gomez-35146
 35147,Dolores,Ejido,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/dolores
 35147,Estación Noé,Paraje,Gómez Palacio,Durango,,Rural,https://postali.app/mx/durango/gomez-palacio/estacion-noe
 35150,15 Letras,Barrio,Lerdo,Durango,Ciudad Lerdo,Urbano,https://postali.app/mx/durango/lerdo/15-letras
