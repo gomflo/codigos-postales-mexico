@@ -543,6 +543,7 @@
 34215,La Sauceda,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/la-sauceda
 34215,Las Huertas,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/las-huertas
 34215,Lomas de San Ignacio,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/lomas-de-san-ignacio
+34215,Privada Real de la Montaña,Condominio,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privada-real-de-la-montana
 34215,Privadas de Puerta Norte 1,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-1
 34215,Privadas de Puerta Norte 2,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-2
 34215,Privadas de Puerta Norte 3,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-3
@@ -851,6 +852,7 @@
 34320,San Lorenzo,Hacienda,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-lorenzo
 34320,San Luis [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-luis-granja
 34323,Antonio Gaxiola (La Carreta),Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/antonio-gaxiola-la-carreta
+34323,El Registrillo,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-registrillo
 34323,José Refugio Salcido,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/jose-refugio-salcido
 34323,Juan Aldama,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/juan-aldama
 34323,Parras de la Fuente,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/parras-de-la-fuente
@@ -2815,6 +2817,7 @@
 34657,El Montón de Piedras,Rancho,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/el-monton-de-piedras
 34657,La Mesa de México,Rancho,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/la-mesa-de-mexico
 34657,Los Sauces,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/los-sauces
+34657,Ranchito de los Orozco,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/ranchito-de-los-orozco
 34657,Santiago de Bozos (Bozos),Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/santiago-de-bozos-bozos
 34658,Macho Bayo,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/macho-bayo
 34658,San José de la Laguna,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/san-jose-de-la-laguna
@@ -3352,10 +3355,10 @@
 34716,San Salvador (El Golfo),Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-salvador-el-golfo
 34717,San Francisco de la Palmita (La Palmita),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-francisco-de-la-palmita-la-palmita
 34720,El Espejo,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/el-espejo
-34720,General Álvaro Obregón,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-alvaro-obregon
-34720,Ignacio Ramírez,Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-ramirez
-34723,Ignacio Allende,Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-allende
-34724,General Calixto Contreras (Colorada),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-calixto-contreras-colorada
+34720,General Álvaro Obregón,Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-alvaro-obregon
+34720,Ignacio Ramírez,Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-ramirez
+34723,Ignacio Allende,Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-allende
+34724,General Calixto Contreras (Colorada),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-calixto-contreras-colorada
 34725,Guadalupe,Granja,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/guadalupe
 34725,José María Pino Suárez (Providencia),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-maria-pino-suarez-providencia
 34725,Rancho la Luz,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/rancho-la-luz
@@ -3369,15 +3372,15 @@
 34726,Rancho Santa María (Las Margaritas),Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/rancho-santa-maria-las-margaritas
 34727,El Jaral,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/el-jaral
 34727,Santa Esperanza,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-esperanza
-34730,Antonio Amaro (Saucillo),Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/antonio-amaro-saucillo
+34730,Antonio Amaro (Saucillo),Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/antonio-amaro-saucillo
 34730,Casa Blanca,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/casa-blanca
 34730,San José de los Herreras,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-jose-de-los-herreras
-34733,Felipe Carrillo Puerto (Tarabillas),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/felipe-carrillo-puerto-tarabillas
-34734,Dos de Abril,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-de-abril
+34733,Felipe Carrillo Puerto (Tarabillas),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/felipe-carrillo-puerto-tarabillas
+34734,Dos de Abril,Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-de-abril
 34734,Santa Bárbara [Rancho],Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-barbara-rancho
 34734,Santa Elena,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-elena
-34735,Carboneras,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/carboneras
-34736,José Guadalupe Rodríguez (Peñuelas),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-guadalupe-rodriguez-penuelas
+34735,Carboneras,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/carboneras
+34736,José Guadalupe Rodríguez (Peñuelas),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-guadalupe-rodriguez-penuelas
 34736,La Puerta,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/la-puerta
 34737,Dos Hermanos,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-hermanos
 34737,La Herradura,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/la-herradura

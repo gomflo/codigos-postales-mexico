@@ -1743,9 +1743,9 @@
 88170,Los Cántaros,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/los-cantaros
 88170,Parque Industrial Longoria,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-industrial-longoria
 88170,Parque Industrial Longoria,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-industrial-longoria-88170
-88175,América,Fraccionamiento,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/america
 88176,Ejido el Bayito,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/ejido-el-bayito
 88176,El Francés y Buenos Aires,Rancho,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/el-frances-y-buenos-aires
+88176,La Cruz,Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/la-cruz
 88176,María Luisa,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/maria-luisa
 88176,Recinto Fiscal,Equipamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/recinto-fiscal
 88176,Unión del Recuerdo,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/union-del-recuerdo
@@ -1821,7 +1821,6 @@
 88276,Edén Country Villas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/eden-country-villas
 88276,Gran Boulevard,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/gran-boulevard
 88276,Valle Real,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/valle-real
-88276,Vista Hermosa,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/vista-hermosa-88276
 88277,Jardines de la Hacienda,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/jardines-de-la-hacienda
 88277,Las Viñas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/las-vinas
 88277,Parque Módulo Industrial Américas,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-modulo-industrial-americas
@@ -1879,6 +1878,7 @@
 88290,Villas del Lago,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/villas-del-lago
 88290,Villas del Sol,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/villas-del-sol
 88290,Viviendas Unidas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/viviendas-unidas
+88292,América,Fraccionamiento,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/america
 88293,América 1,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/america-1
 88293,América 14,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/america-14
 88293,El Caporal,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/el-caporal
@@ -1967,7 +1967,6 @@
 88340,Arcabuz,Pueblo,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/arcabuz
 88346,San Antonio Reyna,Ranchería,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/san-antonio-reyna
 88349,El Ranchito (Cerro Azul),Ranchería,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/el-ranchito-cerro-azul
-88350,La Cruz,Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/la-cruz
 88350,Miguel Alemán (El Carrizo),Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/miguel-aleman-el-carrizo
 88370,Nueva Ciudad Guerrero Centro,Colonia,Guerrero,Tamaulipas,Nueva Ciudad Guerrero,Rural,https://postali.app/mx/tamaulipas/guerrero/nueva-ciudad-guerrero-centro
 88372,Hidalgo,Colonia,Guerrero,Tamaulipas,Nueva Ciudad Guerrero,Rural,https://postali.app/mx/tamaulipas/guerrero/hidalgo
@@ -2352,8 +2351,8 @@
 88780,Villas del Palmar,Fraccionamiento,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/villas-del-palmar
 88780,Villas del Parque,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/villas-del-parque
 88783,El Guerreño,Ejido,Reynosa,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/reynosa/el-guerreno
+88783,Industrial Verde,Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/industrial-verde
 88783,Parque Industrial El Puente (Manimex),Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/parque-industrial-el-puente-manimex
-88783,Parque Industrial Prologis Park Bridge,Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/parque-industrial-prologis-park-bridge
 88783,Puente Nuevo,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/puente-nuevo
 88784,15 de Enero,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/15-de-enero
 88784,Margarita Maza de Juárez,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/margarita-maza-de-juarez

@@ -92,7 +92,7 @@
 01290,Presidentes,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/presidentes
 01296,Ampliación Jalalpa,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/ampliacion-jalalpa
 01296,Jalalpa Tepito,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/jalalpa-tepito
-01296,Jalalpa Tepito 2a Ampliación,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/jalalpa-tepito-2a-ampliacion
+01296,Jalalpa Tepito 2da. Ampliación,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/jalalpa-tepito-2da-ampliacion
 01298,Ampliación Piloto Adolfo López Mateos,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/ampliacion-piloto-adolfo-lopez-mateos
 01299,1a Ampliación Presidentes,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/1a-ampliacion-presidentes
 01299,2a Ampliación Presidentes,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/2a-ampliacion-presidentes
@@ -104,7 +104,7 @@
 01376,Santa Fe Centro Ciudad,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/santa-fe-centro-ciudad
 01376,Santa Fe La Loma,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/santa-fe-la-loma
 01376,Santa Fe Peña Blanca,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/santa-fe-pena-blanca
-01377,Jalalpa El Grande,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/jalalpa-el-grande
+01377,Jalalpa el Grande,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/jalalpa-el-grande
 01389,Santa Fe Tlayapaca,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/santa-fe-tlayapaca
 01400,Olivar del Conde 1a Sección,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/olivar-del-conde-1a-seccion
 01400,Preconcreto,Colonia,Álvaro Obregón,Ciudad de México,Ciudad de México,Urbano,https://postali.app/mx/ciudad-de-mexico/alvaro-obregon/preconcreto
@@ -6919,6 +6919,7 @@
 24060,Ampliación Polvorín,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/ampliacion-polvorin
 24060,Casa Blanca,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/casa-blanca
 24060,Colinas del Sur,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/colinas-del-sur
+24060,Delicias,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/delicias
 24060,El Polvorín,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/el-polvorin
 24060,Jardines,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/jardines
 24060,Las Quintas,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/las-quintas
@@ -6927,7 +6928,6 @@
 24060,Lomas de las Flores,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/lomas-de-las-flores
 24060,Lomas de las Flores II,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/lomas-de-las-flores-ii
 24060,Lomas del Polvorín,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/lomas-del-polvorin
-24060,Lomas Delicias,Colonia,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/lomas-delicias
 24060,Montebello,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/montebello
 24060,Naval Campeche III,Unidad habitacional,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/naval-campeche-iii
 24060,Residencial Bugambilias,Fraccionamiento,Campeche,Campeche,San Francisco de Campeche,Urbano,https://postali.app/mx/campeche/campeche/residencial-bugambilias
@@ -24177,6 +24177,7 @@
 31414,Morelos,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/morelos-31414
 31414,Peña Blanca,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/pena-blanca
 31414,Ramón Reyes,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/ramon-reyes
+31415,CAMCOR Suite Industrial,Zona industrial,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/camcor-suite-industrial
 31415,Campestre del Bosque,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/campestre-del-bosque
 31415,Campestre las Alamedas,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/campestre-las-alamedas
 31415,Granjas Agropecuarias,Colonia,Chihuahua,Chihuahua,Chihuahua,Urbano,https://postali.app/mx/chihuahua/chihuahua/granjas-agropecuarias
@@ -26072,6 +26073,7 @@
 32544,Kali Residencial,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/kali-residencial
 32544,La Gavia Residencial,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/la-gavia-residencial
 32544,Monte de los Viñedos,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/monte-de-los-vinedos
+32544,Punta Vela Residencial,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/punta-vela-residencial
 32545,Abitalia Residencial,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/abitalia-residencial
 32545,Alcázar,Condominio,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/alcazar
 32545,Arroyo del Paraíso,Fraccionamiento,Juárez,Chihuahua,Juárez,Urbano,https://postali.app/mx/chihuahua/juarez/arroyo-del-paraiso
@@ -34007,6 +34009,7 @@
 34215,La Sauceda,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/la-sauceda
 34215,Las Huertas,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/las-huertas
 34215,Lomas de San Ignacio,Colonia,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/lomas-de-san-ignacio
+34215,Privada Real de la Montaña,Condominio,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privada-real-de-la-montana
 34215,Privadas de Puerta Norte 1,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-1
 34215,Privadas de Puerta Norte 2,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-2
 34215,Privadas de Puerta Norte 3,Fraccionamiento,Durango,Durango,Victoria de Durango,Urbano,https://postali.app/mx/durango/durango/privadas-de-puerta-norte-3
@@ -34315,6 +34318,7 @@
 34320,San Lorenzo,Hacienda,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-lorenzo
 34320,San Luis [Granja],Granja,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/san-luis-granja
 34323,Antonio Gaxiola (La Carreta),Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/antonio-gaxiola-la-carreta
+34323,El Registrillo,Ranchería,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/el-registrillo
 34323,José Refugio Salcido,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/jose-refugio-salcido
 34323,Juan Aldama,Ejido,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/juan-aldama
 34323,Parras de la Fuente,Pueblo,Durango,Durango,,Rural,https://postali.app/mx/durango/durango/parras-de-la-fuente
@@ -36279,6 +36283,7 @@
 34657,El Montón de Piedras,Rancho,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/el-monton-de-piedras
 34657,La Mesa de México,Rancho,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/la-mesa-de-mexico
 34657,Los Sauces,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/los-sauces
+34657,Ranchito de los Orozco,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/ranchito-de-los-orozco
 34657,Santiago de Bozos (Bozos),Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/santiago-de-bozos-bozos
 34658,Macho Bayo,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/macho-bayo
 34658,San José de la Laguna,Ranchería,Otáez,Durango,,Rural,https://postali.app/mx/durango/otaez/san-jose-de-la-laguna
@@ -36816,10 +36821,10 @@
 34716,San Salvador (El Golfo),Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-salvador-el-golfo
 34717,San Francisco de la Palmita (La Palmita),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-francisco-de-la-palmita-la-palmita
 34720,El Espejo,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/el-espejo
-34720,General Álvaro Obregón,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-alvaro-obregon
-34720,Ignacio Ramírez,Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-ramirez
-34723,Ignacio Allende,Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-allende
-34724,General Calixto Contreras (Colorada),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-calixto-contreras-colorada
+34720,General Álvaro Obregón,Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-alvaro-obregon
+34720,Ignacio Ramírez,Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-ramirez
+34723,Ignacio Allende,Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/ignacio-allende
+34724,General Calixto Contreras (Colorada),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/general-calixto-contreras-colorada
 34725,Guadalupe,Granja,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/guadalupe
 34725,José María Pino Suárez (Providencia),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-maria-pino-suarez-providencia
 34725,Rancho la Luz,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/rancho-la-luz
@@ -36833,15 +36838,15 @@
 34726,Rancho Santa María (Las Margaritas),Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/rancho-santa-maria-las-margaritas
 34727,El Jaral,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/el-jaral
 34727,Santa Esperanza,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-esperanza
-34730,Antonio Amaro (Saucillo),Pueblo,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/antonio-amaro-saucillo
+34730,Antonio Amaro (Saucillo),Ejido,Guadalupe Victoria,Durango,,Urbano,https://postali.app/mx/durango/guadalupe-victoria/antonio-amaro-saucillo
 34730,Casa Blanca,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/casa-blanca
 34730,San José de los Herreras,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/san-jose-de-los-herreras
-34733,Felipe Carrillo Puerto (Tarabillas),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/felipe-carrillo-puerto-tarabillas
-34734,Dos de Abril,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-de-abril
+34733,Felipe Carrillo Puerto (Tarabillas),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/felipe-carrillo-puerto-tarabillas
+34734,Dos de Abril,Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-de-abril
 34734,Santa Bárbara [Rancho],Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-barbara-rancho
 34734,Santa Elena,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/santa-elena
-34735,Carboneras,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/carboneras
-34736,José Guadalupe Rodríguez (Peñuelas),Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-guadalupe-rodriguez-penuelas
+34735,Carboneras,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/carboneras
+34736,José Guadalupe Rodríguez (Peñuelas),Ejido,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/jose-guadalupe-rodriguez-penuelas
 34736,La Puerta,Pueblo,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/la-puerta
 34737,Dos Hermanos,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/dos-hermanos
 34737,La Herradura,Ranchería,Guadalupe Victoria,Durango,,Rural,https://postali.app/mx/durango/guadalupe-victoria/la-herradura
@@ -51010,7 +51015,6 @@
 39016,San Rafael Norte,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/san-rafael-norte
 39016,SUSPEG Guerrero Cumple,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/suspeg-guerrero-cumple
 39016,Tlacaellel,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/tlacaellel
-39016,Valle Verde,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/valle-verde
 39016,Villas San Rafael,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-san-rafael
 39016,Villas Tlalmeca,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-tlalmeca
 39016,Zona Industrial,Zona industrial,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/zona-industrial
@@ -51243,8 +51247,8 @@
 39090,INFONAVIT,Unidad habitacional,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/infonavit
 39090,Jacarandas,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/jacarandas
 39090,Jacarandas,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/jacarandas-39090
+39090,Lomas Diamante,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/lomas-diamante
 39090,Los Alarcón,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/los-alarcon
-39090,Milpizaco,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/milpizaco
 39090,Pensadores,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/pensadores
 39090,Periodistas,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/periodistas
 39090,Residencial Bugambilias,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/residencial-bugambilias
@@ -51260,6 +51264,7 @@
 39095,Villas de Ocotepec,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-de-ocotepec
 39095,Villas del Parador,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-del-parador
 39096,20 de Noviembre,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/20-de-noviembre
+39096,Aurora,Condominio,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/aurora
 39096,Huicacalli,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/huicacalli
 39096,Linaloe,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/linaloe
 39096,Mirna Acevedo de Juárez,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/mirna-acevedo-de-juarez
@@ -51272,9 +51277,11 @@
 39096,Villas Vicente Guerrero,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-vicente-guerrero
 39097,Guerrero 200,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/guerrero-200
 39097,Lomas de Ocotepec,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/lomas-de-ocotepec
+39097,Milpizaco,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/milpizaco
 39097,Reforma,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/reforma-39097
 39097,Revolución,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/revolucion
 39097,Rinconada de Ocotepec,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/rinconada-de-ocotepec
+39097,Valle Verde,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/valle-verde
 39097,Villa Lucerna,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villa-lucerna
 39097,Villas Caminos del Sur,Colonia,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/villas-caminos-del-sur
 39098,Don Ely,Fraccionamiento,Chilpancingo de los Bravo,Guerrero,Chilpancingo de los Bravo,Urbano,https://postali.app/mx/guerrero/chilpancingo-de-los-bravo/don-ely
@@ -67587,6 +67594,7 @@
 48075,El Colomo,Ranchería,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/el-colomo
 48076,El Arrayán,Pueblo,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/el-arrayan
 48076,El Salto (Cerritos),Ranchería,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/el-salto-cerritos
+48077,El Guamúchil,Ranchería,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/el-guamuchil
 48077,Tepospizaloya,Pueblo,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/tepospizaloya
 48078,San Pío,Ranchería,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/san-pio
 48080,Santa Rosalía,Pueblo,Ayutla,Jalisco,,Rural,https://postali.app/mx/jalisco/ayutla/santa-rosalia
@@ -79392,10 +79400,12 @@
 58774,La Alberca,Rancho,Purépero,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/purepero/la-alberca
 58780,Centro,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/centro
 58780,El Mirador,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/el-mirador
+58780,El Ranchito,Colonia,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/el-ranchito
 58780,Emiliano Zapata,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/emiliano-zapata
 58780,Jacarandas,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/jacarandas
 58780,Josefa Ortiz de Domínguez,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/josefa-ortiz-de-dominguez
 58780,La Peña,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/la-pena
+58780,Las Granjas (Las Trojas),Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/las-granjas-las-trojas
 58780,Lázaro Cárdenas,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/lazaro-cardenas
 58780,Mújica,Colonia,Jiménez,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/jimenez/mujica
 58782,La Jabonera,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-jabonera
@@ -79403,15 +79413,13 @@
 58783,Casita el Injerto,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/casita-el-injerto
 58783,La Estación,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-estacion
 58783,Los Espinos,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/los-espinos
-58785,El Ranchito,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/el-ranchito
 58785,Huandacuca (Mariana),Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/huandacuca-mariana
 58786,Ampliación el Llano,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/ampliacion-el-llano
 58786,Las Colonias,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/las-colonias
-58786,Las Granjas (Las Trojas),Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/las-granjas-las-trojas
-58787,La Raya,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-raya
 58788,Caurio de Guadalupe (Cabrío),Pueblo,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/caurio-de-guadalupe-cabrio
 58788,Caurio de la Rinconada,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/caurio-de-la-rinconada
 58788,La Purísima (Las Peñas),Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-purisima-las-penas
+58788,La Raya,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-raya
 58790,Cerrito Largo (Los Cerritos),Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/cerrito-largo-los-cerritos
 58790,La Soledad,Ranchería,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/la-soledad
 58793,El Cuatro,Pueblo,Jiménez,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/jimenez/el-cuatro
@@ -80465,41 +80473,41 @@
 59497,Los Fresnos,Ranchería,Penjamillo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/penjamillo/los-fresnos
 59498,El Chupadero,Ranchería,Penjamillo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/penjamillo/el-chupadero
 59500,Arboledas,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/arboledas
+59500,Auchén,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/auchen
 59500,Bellavista,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/bellavista
 59500,Dr. Ignacio Chávez,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/dr-ignacio-chavez
 59500,El Durazno,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/el-durazno
 59500,El Mirador,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/el-mirador
+59500,El Potrerito,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-potrerito
 59500,El Sabino,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/el-sabino
 59500,Jardines del Paraíso,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/jardines-del-paraiso
+59500,La Loma del Soyate,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-loma-del-soyate
 59500,Linda Vista,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/linda-vista
 59500,Lindavista,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/lindavista
 59500,Loma Real de Larios,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/loma-real-de-larios
 59500,Lomas de San José,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/lomas-de-san-jose
 59500,San José de Gracia,Pueblo,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/san-jose-de-gracia
 59500,Tenería,Colonia,Marcos Castellanos,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/marcos-castellanos/teneria
-59503,Auchén,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/auchen
+59503,Barranca de la Virgen,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/barranca-de-la-virgen
 59503,El Jarrero,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-jarrero
-59503,El Potrerito,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-potrerito
-59503,La Loma del Soyate,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-loma-del-soyate
-59504,Barranca de la Virgen,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/barranca-de-la-virgen
-59504,La Estancia del Monte (China),Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-estancia-del-monte-china
-59504,La Villita [Desviación de los Olivos],Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-villita-desviacion-de-los-olivos
+59505,Desviación de los Olivos La Villita,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/desviacion-de-los-olivos-la-villita
+59505,La Estancia del Monte (China),Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-estancia-del-monte-china
 59505,La Frontera,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-frontera
 59505,La Rosa,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-rosa
+59505,La Tinaja de los Ruiz,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-tinaja-de-los-ruiz
 59505,La Tinaja Seca,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-tinaja-seca
 59505,La Villita,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-villita
 59505,Los Olivos de Ordeña,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/los-olivos-de-ordena
 59505,San Miguel,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/san-miguel
-59506,La Nopalera,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-nopalera
 59506,Loma Ojo de Rana,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/loma-ojo-de-rana
 59506,Ojo de Rana,Pueblo,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/ojo-de-rana
 59507,El Sabino,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-sabino-59507
 59507,La Arena,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-arena
+59507,La Nopalera,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-nopalera
 59507,Los Cojos,Ranchería,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/los-cojos
 59508,El Espino,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-espino
 59508,El Espino de Abajo,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/el-espino-de-abajo
 59508,Izote,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/izote
-59508,La Tinaja de los Ruiz,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/la-tinaja-de-los-ruiz
 59508,Paso Real,Rancho,Marcos Castellanos,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/marcos-castellanos/paso-real
 59510,Jiquilpan de Juárez Centro,Colonia,Jiquilpan,Michoacán de Ocampo,Jiquilpan de Juárez,Urbano,https://postali.app/mx/michoacan/jiquilpan/jiquilpan-de-juarez-centro
 59512,La Camelina,Colonia,Jiquilpan,Michoacán de Ocampo,Jiquilpan de Juárez,Urbano,https://postali.app/mx/michoacan/jiquilpan/la-camelina
@@ -80938,7 +80946,7 @@
 59792,Huancito,Pueblo,Chilchota,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/chilchota/huancito
 59792,Ichán,Pueblo,Chilchota,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/chilchota/ichan
 59792,Santa Cruz,Colonia,Chilchota,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chilchota/santa-cruz
-59793,San Juan Carapan,Ranchería,Chilchota,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/chilchota/san-juan-carapan
+59793,San Juan Carapan,Ranchería,Chilchota,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chilchota/san-juan-carapan
 59794,Tacuro (Santa María Tacuro),Pueblo,Chilchota,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chilchota/tacuro-santa-maria-tacuro
 59795,Santo Tomás,Pueblo,Chilchota,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chilchota/santo-tomas
 59796,Urén,Pueblo,Chilchota,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chilchota/uren
@@ -81117,26 +81125,25 @@
 59940,San Rafael INFONAVIT,Conjunto habitacional,Cotija,Michoacán de Ocampo,Cotija de la Paz,Urbano,https://postali.app/mx/michoacan/cotija/san-rafael-infonavit
 59940,Valle Verde,Fraccionamiento,Cotija,Michoacán de Ocampo,Cotija de la Paz,Urbano,https://postali.app/mx/michoacan/cotija/valle-verde
 59943,El Puerto,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-puerto
-59943,Las Peñas,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/las-penas
-59944,Alegre,Rancho,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/alegre
-59944,El Callejón de Ayumba,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-callejon-de-ayumba
 59944,El Moral,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-moral
-59944,El Quinto,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-quinto
 59944,La Esperanza,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-esperanza
 59944,Los Zapotes,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-zapotes
-59944,Puente del Jaral,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/puente-del-jaral
 59944,San Pablo,Ejido,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/san-pablo
 59945,Barranca Clara,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/barranca-clara
 59945,El Barrio,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-barrio
 59945,El Paraíso de Rubén Romero,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-paraiso-de-ruben-romero
 59945,El Sauz,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-sauz
 59945,Potrero del Sauz (Los Núñez),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/potrero-del-sauz-los-nunez
+59945,Puente del Jaral,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/puente-del-jaral
 59946,Coameo Grande (Coameo de San Lorenzo),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/coameo-grande-coameo-de-san-lorenzo
 59946,El Paso,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-paso
 59946,La Zanja (La Purísima),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-zanja-la-purisima
 59946,San Juanico,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/san-juanico
 59946,Santa María,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/santa-maria
+59947,Alegre,Rancho,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/alegre
 59947,Ayumba,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/ayumba
+59947,El Callejón de Ayumba,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-callejon-de-ayumba
+59947,El Quinto,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-quinto
 59947,La Resolana,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-resolana
 59947,Los Ángeles,Rancho,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-angeles
 59947,Rancho de René Valencia,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/rancho-de-rene-valencia
@@ -81146,7 +81153,6 @@
 59948,El Moral,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-moral-59948
 59948,Jaripitiro,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/jaripitiro
 59948,La Atarjea,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-atarjea
-59950,Agua del Maguey,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/agua-del-maguey
 59950,El Carrizal,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-carrizal
 59950,El Conejo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-conejo
 59950,El Lobo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-lobo
@@ -81155,30 +81161,32 @@
 59950,Varal de las Flores,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/varal-de-las-flores
 59953,Agua de Gallo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/agua-de-gallo
 59953,El Sillete,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-sillete
-59953,La Cuartilla,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-cuartilla
 59953,Llano de Tío Marcos,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/llano-de-tio-marcos
+59953,Los Espinozas,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-espinozas
 59953,Plan del Cerro (La Playa),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/plan-del-cerro-la-playa
+59953,Varal de los Fresnos,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/varal-de-los-fresnos
+59954,Agua del Maguey,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/agua-del-maguey
 59954,El Mentidero,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-mentidero
 59954,Las Capulinas (Los Capulines),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/las-capulinas-los-capulines
-59954,Lorenzo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/lorenzo
-59954,Varal de los Fresnos,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/varal-de-los-fresnos
 59955,La Mesa del Salate,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-mesa-del-salate
 59955,La Mina,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-mina
+59955,Lorenzo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/lorenzo
 59955,Los Alisos Dos,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-alisos-dos
-59955,Los Espinozas,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-espinozas
 59956,El Fresnito,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-fresnito
+59956,La Cuartilla,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-cuartilla
+59956,Las Peñas,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/las-penas
 59956,Los Amoles,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-amoles
-59956,Los Pilares,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-pilares
 59957,Calabazas,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/calabazas
+59957,El Llano Largo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-llano-largo
 59957,El Palmar,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-palmar
+59957,Guayabillo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/guayabillo
 59957,Los Chapilis,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-chapilis
 59957,Los Gallineros,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-gallineros
+59957,Los Pilares,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/los-pilares
 59957,Plaza Quemada,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/plaza-quemada
 59957,San Nicolás,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/san-nicolas
-59958,El Llano Largo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-llano-largo
 59958,El Mitote,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-mitote
 59958,El Potrero de Adentro,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/el-potrero-de-adentro
-59958,Guayabillo,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/guayabillo
 59958,La Tinaja,Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/la-tinaja
 59958,Las Trojas (El Fresno),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/las-trojas-el-fresno
 59958,Lourdes (El Perico),Ranchería,Cotija,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/cotija/lourdes-el-perico
@@ -81479,7 +81487,6 @@
 60154,Exhacienda de San Lázaro de las Catarinas,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/exhacienda-de-san-lazaro-de-las-catarinas
 60154,Ignacio Cervantes,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/ignacio-cervantes
 60154,La Cienega,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-cienega
-60154,La Esperanza,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-esperanza-60154
 60154,La Esperanza Oriente,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-esperanza-oriente
 60154,La Guadalupana,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-guadalupana
 60154,La Huerta,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-huerta-60154
@@ -81514,8 +81521,10 @@
 60156,La Estrella,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-estrella
 60156,La Isla,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-isla
 60156,La Mujer Campesina,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/la-mujer-campesina
+60156,La Providencia (La Lagunita),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-providencia-la-lagunita
 60156,Las Frisias,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/las-frisias-60156
 60156,Las Palomas,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/las-palomas
+60156,Laureles,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/laureles
 60156,Loma Bonita,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/loma-bonita
 60156,Lomas del Bosque,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/lomas-del-bosque
 60156,Los Fresnos,Colonia,Uruapan,Michoacán de Ocampo,Uruapan,Urbano,https://postali.app/mx/michoacan/uruapan/los-fresnos
@@ -81680,12 +81689,10 @@
 60224,La Alberca,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-alberca
 60224,La Bellota,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-bellota
 60225,La Cortina,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-cortina
-60225,La Providencia (La Lagunita),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-providencia-la-lagunita
 60226,El Hucaz (Ukás),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/el-hucaz-ukas
 60226,El Puerto,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/el-puerto
 60226,La Huizachera,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-huizachera
 60226,La Joya de los Chivos,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-joya-de-los-chivos
-60226,Los Tanques (El Túnel),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/los-tanques-el-tunel
 60226,Mata de Plátano,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/mata-de-platano
 60226,San José del Puerto,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/san-jose-del-puerto
 60227,La Chichica,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-chichica
@@ -81719,6 +81726,7 @@
 60235,La Soledad,Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-soledad-60235
 60235,La Unión,Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/la-union
 60235,Lagunillas (Las Carmelitas),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/lagunillas-las-carmelitas
+60235,Los Tanques (El Túnel),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/los-tanques-el-tunel
 60235,Mata de Plátano (Los Cuadros),Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/mata-de-platano-los-cuadros
 60235,Matanguarán (San José del Valle),Pueblo,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/matanguaran-san-jose-del-valle
 60235,Rancho Viejo,Ranchería,Uruapan,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/uruapan/rancho-viejo
@@ -82057,10 +82065,12 @@
 60464,La Paja,Rancho,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/la-paja
 60464,Las Canoas,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/las-canoas
 60464,Las Higueras,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/las-higueras
+60464,Las Mesteñas,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/las-mestenas
 60464,Los Fresnos,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/los-fresnos
 60464,Los Ojos de Agua,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/los-ojos-de-agua
 60464,Ojo de Agua (El Ojo de Agua del Palmito),Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/ojo-de-agua-el-ojo-de-agua-del-palmito
 60464,Palmito del Poniente,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/palmito-del-poniente
+60464,Palo Picado,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/palo-picado
 60464,Pareo,Pueblo,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/pareo
 60464,Pila Honda,Rancho,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/pila-honda
 60465,Agua Zarca,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/agua-zarca
@@ -82071,8 +82081,6 @@
 60465,La Cuchilla,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/la-cuchilla
 60465,La Lagunilla,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/la-lagunilla
 60465,Puerto de las Cruces,Rancho,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/puerto-de-las-cruces
-60466,Las Mesteñas,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/las-mestenas
-60466,Palo Picado,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/palo-picado
 60466,Santa Catarina,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/santa-catarina
 60466,Uringüitiro,Ranchería,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/uringuitiro
 60467,Belén,Rancho,Tancítaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tancitaro/belen
@@ -82417,9 +82425,9 @@
 60560,Cansangüe,Ranchería,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/cansangue
 60560,El Bejuco,Ranchería,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/el-bejuco
 60563,Pancha López,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/pancha-lopez
-60564,Colomo del Bule,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/colomo-del-bule
-60564,El Aguaje Viejo,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/el-aguaje-viejo
 60564,El Montoso,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/el-montoso
+60565,Colomo del Bule,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/colomo-del-bule
+60565,El Aguaje Viejo,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/el-aguaje-viejo
 60565,El Cajón,Ranchería,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/el-cajon
 60565,La Bocanda,Pueblo,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/la-bocanda
 60565,La Palma (Los Mojos),Ejido,Tepalcatepec,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tepalcatepec/la-palma-los-mojos
@@ -83002,11 +83010,13 @@
 60828,El Sípimo,Ranchería,Chinicuila,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chinicuila/el-sipimo
 60828,Los Mojos,Rancho,Chinicuila,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chinicuila/los-mojos
 60828,Los Ocotes,Rancho,Chinicuila,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/chinicuila/los-ocotes
+60840,Ahuijullito,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/ahuijullito
 60840,Buenavista,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/buenavista
 60840,Casas VIVAH,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/casas-vivah
 60840,Cerro de Guzmán,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/cerro-de-guzman
 60840,Chinistila,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/chinistila
 60840,Coalcomán de Vázquez Pallares,Pueblo,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/coalcoman-de-vazquez-pallares
+60840,El Guayabo,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-guayabo
 60840,El Mirador,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-mirador
 60840,Emiliano Zapata,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/emiliano-zapata
 60840,Empleados de La SARH,Colonia,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/empleados-de-la-sarh
@@ -83086,11 +83096,9 @@
 60846,Rancho Viejo,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/rancho-viejo
 60846,San Marcos,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/san-marcos
 60846,Valladares,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/valladares
-60847,Ahuijullito,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/ahuijullito
 60847,Chantomas,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/chantomas
 60847,El Churi,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-churi
 60847,El Cuartón,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-cuarton
-60847,El Guayabo,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-guayabo
 60847,El Jazmín,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-jazmin
 60847,El Puerto de las Cruces,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-puerto-de-las-cruces
 60847,El Quemado,Rancho,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/coalcoman-de-vazquez-pallares/el-quemado
@@ -85182,7 +85190,6 @@
 61312,Villas del Fresno,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/villas-del-fresno
 61313,Las Mesas,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/las-mesas
 61314,Kilómetro Dieciséis Crucero de Irapeo,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/kilometro-dieciseis-crucero-de-irapeo
-61314,Pitorreal (Pino Real),Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/pitorreal-pino-real
 61314,Puente Irapeo,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/puente-irapeo
 61314,Unión de Progreso (Lomas de Irapeo),Pueblo,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/union-de-progreso-lomas-de-irapeo
 61320,El Durazno,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/el-durazno
@@ -85210,6 +85217,7 @@
 61324,El Vaquerito,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/el-vaquerito
 61324,Kilómetro 23,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/kilometro-23
 61324,La Galera (La Resinera),Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/la-galera-la-resinera
+61324,Pitorreal (Pino Real),Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/pitorreal-pino-real
 61324,Pontezuelas,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/pontezuelas
 61324,Uña de Gato (Río Belo),Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/una-de-gato-rio-belo
 61325,Peña Cargada,Ranchería,Charo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/charo/pena-cargada
@@ -86324,25 +86332,25 @@
 61614,Lázaro Cárdenas (San Bartolo Pareo),Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/lazaro-cardenas-san-bartolo-pareo
 61614,San Miguel Charahuén,Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/san-miguel-charahuen
 61614,San Pedro Pareo,Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/san-pedro-pareo
-61615,El Zapote,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-zapote
 61615,La Vitela (Los Pozos),Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-vitela-los-pozos
 61615,Zurumútaro (Tzurumútaro),Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/zurumutaro-tzurumutaro
-61616,De Álvarez,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/de-alvarez
 61616,Isla de Tecuena,Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/isla-de-tecuena
 61616,Isla Yunuén,Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/isla-yunuen
 61616,Janitzio (Isla Janitzio),Pueblo,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/janitzio-isla-janitzio
-61616,La Tinaja,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-tinaja
 61617,Ampliación Buena Vista,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/ampliacion-buena-vista
 61617,Buenavista,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/buenavista
 61617,Chapultepec,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/chapultepec
 61617,El Crucero de Chapultepec,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-crucero-de-chapultepec
-61617,El Durazno,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-durazno
 61617,La Ciénega,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-cienega
 61617,Miguel Hidalgo (La Cadenita),Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/miguel-hidalgo-la-cadenita
+61618,De Álvarez,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/de-alvarez
 61618,El Aguacate,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-aguacate
+61618,El Durazno,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-durazno
+61618,El Zapote,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/el-zapote
 61618,Ex-Hacienda la Tinaja,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/ex-hacienda-la-tinaja
 61618,La Lagunita,Rancho,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-lagunita
 61618,La Pequeña Tinajita,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-pequena-tinajita
+61618,La Tinaja,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/la-tinaja
 61618,Las Trojes del Durazno,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/las-trojes-del-durazno
 61618,Nueva Puerta de Cadena,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/nueva-puerta-de-cadena
 61618,Puerta de Cadena,Ranchería,Pátzcuaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/patzcuaro/puerta-de-cadena
@@ -86390,18 +86398,18 @@
 61640,El Llanito,Colonia,Huiramba,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/huiramba/el-llanito
 61640,Huiramba,Pueblo,Huiramba,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/huiramba/huiramba
 61640,Ricardo Flores Magón,Colonia,Huiramba,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/huiramba/ricardo-flores-magon
+61640,San José,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/san-jose
+61643,Los Cerritos,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/los-cerritos
 61644,Las Tablas,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/las-tablas
 61645,El Carmen,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/el-carmen
-61645,Las Trojes,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/las-trojes
+61645,La Providencia,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/la-providencia
 61646,El Sauz,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/el-sauz
-61646,La Providencia,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/la-providencia
-61646,Los Cerritos,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/los-cerritos
-61646,San José,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/san-jose
 61647,El Pedregal,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/el-pedregal
 61647,El Refugio,Rancho,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/el-refugio
 61647,El Sobrado,Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/el-sobrado
 61647,Joya Chica,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/joya-chica
 61647,La Reunión,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/la-reunion
+61647,Las Trojes,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/las-trojes
 61647,Quirínguaro (San Simón Quirínguaro),Pueblo,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/quiringuaro-san-simon-quiringuaro
 61648,La Nopalerita,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/la-nopalerita
 61648,La Presa,Ranchería,Huiramba,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huiramba/la-presa
@@ -86419,6 +86427,7 @@
 61650,El Aile,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/el-aile
 61650,El Encanto,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/el-encanto
 61650,El Mirador,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/el-mirador
+61650,El Olimpo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-olimpo
 61650,El Venado,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/el-venado
 61650,Ex Hacienda Canicuaro,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/ex-hacienda-canicuaro
 61650,Falda de la Mesa,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/falda-de-la-mesa
@@ -86441,6 +86450,7 @@
 61650,Mujeres Divinas,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/mujeres-divinas
 61650,Parque Hidalgo,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/parque-hidalgo
 61650,Purísima,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/purisima
+61650,Santa Paula,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/santa-paula
 61650,Tacambaro de Codallos Centro,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/tacambaro-de-codallos-centro
 61650,Trabajo y Confianza,Colonia,Tacámbaro,Michoacán de Ocampo,Tacámbaro de Codallos,Urbano,https://postali.app/mx/michoacan/tacambaro/trabajo-y-confianza
 61652,Buenavista,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/buenavista
@@ -86468,6 +86478,7 @@
 61654,El Mayorazgo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-mayorazgo
 61654,El Salto,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-salto
 61654,La Magdalena,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-magdalena
+61654,La Planta,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-planta
 61654,La Viña,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-vina
 61654,Los Jacales,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/los-jacales
 61654,Los Morales,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/los-morales
@@ -86480,16 +86491,12 @@
 61655,De la Ilusión,Rancho,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/de-la-ilusion
 61655,El Atascoso,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-atascoso
 61655,El Durazno,Pueblo,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-durazno
-61655,El Olimpo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-olimpo
 61655,El Rosal,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-rosal
-61655,La Planta,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-planta
 61655,La Policlínica,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-policlinica
 61655,Machúparo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/machuparo
 61655,Pinos Altos,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/pinos-altos
-61655,Pueblo Viejo de la Sierra,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/pueblo-viejo-de-la-sierra
 61655,Rancho Adelas,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/rancho-adelas
 61655,San Antonio de Viña,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/san-antonio-de-vina
-61655,Santa Paula,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/santa-paula
 61655,Serrano,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/serrano
 61656,El Pedregoso,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-pedregoso
 61656,Las Latas,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/las-latas
@@ -86532,14 +86539,12 @@
 61659,La Noria,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-noria
 61659,Los Llanos,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/los-llanos
 61659,Plan de la Cárcel (Puente del Eje),Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/plan-de-la-carcel-puente-del-eje
+61659,Pueblo Viejo de la Sierra,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/pueblo-viejo-de-la-sierra
 61659,Quiterio,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/quiterio
 61659,San Juan de Viña,Pueblo,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/san-juan-de-vina
 61663,Agua Dulce,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/agua-dulce
 61663,Caracha,Ejido,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/caracha
-61663,El Limón,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-limon
 61663,La Loma,Pueblo,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-loma
-61663,La Mesa del Pinal,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-mesa-del-pinal
-61663,La Sanguijuela,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-sanguijuela
 61664,El Reparo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-reparo
 61664,La Tinaja,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-tinaja
 61664,Los Cajones,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/los-cajones
@@ -86600,7 +86605,10 @@
 61674,Chipícuaro,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/chipicuaro
 61674,Chupio,Ejido,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/chupio
 61674,Corral de Piedra,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/corral-de-piedra
+61674,El Limón,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-limon
 61674,La Guagua,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-guagua
+61674,La Mesa del Pinal,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-mesa-del-pinal
+61674,La Sanguijuela,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/la-sanguijuela
 61674,Ojo de Agua de Chupio (La Noria),Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/ojo-de-agua-de-chupio-la-noria
 61675,El Conejo,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/el-conejo
 61675,Ojo de Agua,Ranchería,Tacámbaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/tacambaro/ojo-de-agua
@@ -86995,34 +87003,33 @@
 61760,Nueva Italia de Ruiz,Pueblo,Múgica,Michoacán de Ocampo,Nueva Italia de Ruiz,Urbano,https://postali.app/mx/michoacan/mugica/nueva-italia-de-ruiz
 61760,Obrera,Colonia,Múgica,Michoacán de Ocampo,Nueva Italia de Ruiz,Urbano,https://postali.app/mx/michoacan/mugica/obrera
 61760,Pablo Padilla,Colonia,Múgica,Michoacán de Ocampo,Nueva Italia de Ruiz,Urbano,https://postali.app/mx/michoacan/mugica/pablo-padilla
+61760,Rancho Orozco,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/rancho-orozco
 61760,Reforma,Colonia,Múgica,Michoacán de Ocampo,Nueva Italia de Ruiz,Urbano,https://postali.app/mx/michoacan/mugica/reforma
+61763,El Marqués,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-marques
 61763,Estación Nueva Italia,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/estacion-nueva-italia
-61763,Rancho Orozco,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/rancho-orozco
-61764,La Limonera,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-limonera
+61764,Ciruelo,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/ciruelo
 61764,La Pista de la Curva,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-pista-de-la-curva
-61765,Ciruelo,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/ciruelo
-61766,Cama de Piedra,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cama-de-piedra
-61766,La Zicua,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-zicua
 61766,Vista Hermosa (El Canal),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/vista-hermosa-el-canal
 61769,Crucero de las Casitas (Las Camelinas),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/crucero-de-las-casitas-las-camelinas
 61769,Cuatro Caminos,Pueblo,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cuatro-caminos
+61769,El Terreplén,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-terreplen
 61770,El Ceñidor,Pueblo,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-cenidor
+61770,Estación Ceñidor,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/estacion-cenidor
 61770,Nueva del Ceñidor,Colonia,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/nueva-del-cenidor
-61773,Cerro Blanco,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cerro-blanco
-61773,Estación Ceñidor,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/estacion-cenidor
-61774,El Marqués,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-marques
+61775,Cerro Blanco,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cerro-blanco
 61775,Cussi (Estación Cusi),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cussi-estacion-cusi
 61775,El Pando (Capiripando),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-pando-capiripando
-61775,El Terreplén,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-terreplen
 61775,Nuevo Coróndiro,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/nuevo-corondiro
+61776,Cama de Piedra,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cama-de-piedra
 61776,El Columpio,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-columpio
 61776,La Jitomatera,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-jitomatera
 61776,La Palmera,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-palmera
+61776,La Zicua,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-zicua
 61776,Lateral el Uruguay,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/lateral-el-uruguay
 61776,San Martín,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/san-martin
 61776,San Miguel,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/san-miguel
 61780,La Soledad (El Jabalí),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-soledad-el-jabali
-61783,Lateral Mocho (El Rápido),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/lateral-mocho-el-rapido
+61780,Lateral Mocho (El Rápido),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/lateral-mocho-el-rapido
 61784,Guayabo Nuevo,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/guayabo-nuevo
 61785,Lateral de la Pareja,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/lateral-de-la-pareja
 61786,Los Serapios,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/los-serapios
@@ -87030,15 +87037,15 @@
 61790,Gámbara,Pueblo,Múgica,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/mugica/gambara
 61793,El Guayabo Viejo,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-guayabo-viejo
 61793,La Pastoría,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/la-pastoria
-61793,Las Casitas,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/las-casitas
 61793,Rancho Nuevo (Pueblo Nuevo),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/rancho-nuevo-pueblo-nuevo
+61794,El Diez,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-diez
 61794,El Letrero,Ejido,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-letrero
+61795,Carrera de Mata (Atuto),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/carrera-de-mata-atuto
+61795,Cirián,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cirian
 61795,Crucero de Carrera de Mata,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/crucero-de-carrera-de-mata
 61795,Nuevo Capirio,Pueblo,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/nuevo-capirio
-61796,Cirián,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/cirian
-61796,El Diez,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/el-diez
+61796,Las Casitas,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/las-casitas
 61796,Santo Domingo,Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/santo-domingo
-61797,Carrera de Mata (Atuto),Ranchería,Múgica,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/mugica/carrera-de-mata-atuto
 61800,4 Caminos,Colonia,Salvador Escalante,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/salvador-escalante/4-caminos
 61800,Antorcha Campesina,Colonia,Salvador Escalante,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/salvador-escalante/antorcha-campesina
 61800,Camelinas,Colonia,Salvador Escalante,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/salvador-escalante/camelinas
@@ -87478,16 +87485,17 @@
 61899,Las Juntas,Ranchería,Churumuco,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/churumuco/las-juntas-61899
 61899,Potrero de Corpus,Pueblo,Churumuco,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/churumuco/potrero-de-corpus
 61900,Barrio Alto,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/barrio-alto
+61900,Cuimbo (Coimbo),Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/cuimbo-coimbo
 61900,Cuirindalito,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/cuirindalito
 61900,El Mirador,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/el-mirador
+61900,El Paso del Pinzán,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-paso-del-pinzan
 61900,El Porvenir,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/el-porvenir
+61900,La Escondida,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/la-escondida
 61900,La Laguna,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/la-laguna
 61900,Las Flores,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/las-flores
 61900,Las Palmeras,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/las-palmeras
 61900,Los Cuirindales,Colonia,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/los-cuirindales
 61900,Nocupétaro de Morelos,Pueblo,Nocupétaro,Michoacán de Ocampo,,Urbano,https://postali.app/mx/michoacan/nocupetaro/nocupetaro-de-morelos
-61903,Cuimbo (Coimbo),Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/cuimbo-coimbo
-61903,El Paso del Pinzán,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-paso-del-pinzan
 61904,El Palmar,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-palmar
 61904,La Chorreada (La Peña Chorreada),Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/la-chorreada-la-pena-chorreada
 61904,Los Cuirindales,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/los-cuirindales-61904
@@ -87495,7 +87503,6 @@
 61904,San Nicolás,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/san-nicolas
 61905,El Coyol,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-coyol
 61905,El Coyolito,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-coyolito
-61905,La Escondida,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/la-escondida
 61907,Ceiba Prieta,Ranchería,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/ceiba-prieta
 61907,El Cacao,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-cacao
 61907,El Palo Blanco,Rancho,Nocupétaro,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/nocupetaro/el-palo-blanco
@@ -87795,7 +87802,6 @@
 61956,Las Juntas,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/las-juntas
 61956,Mesa de Tototlán,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/mesa-de-tototlan
 61956,Santa Elena,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/santa-elena
-61956,Tecario,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/tecario
 61957,Baztán del Cobre,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/baztan-del-cobre
 61957,El Anono,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-anono
 61957,El Palmar,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-palmar
@@ -87807,6 +87813,7 @@
 61957,Ojo de Agua de Uro,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/ojo-de-agua-de-uro
 61957,San José del Palmar,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/san-jose-del-palmar
 61957,Santa Lucía,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/santa-lucia
+61957,Tecario,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/tecario
 61957,Uro,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/uro
 61958,Aparandán,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/aparandan
 61958,El Sipiate de los Ayllón,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-sipiate-de-los-ayllon
@@ -87821,7 +87828,6 @@
 61959,Agua del Refugio (Agua Hedionda),Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/agua-del-refugio-agua-hedionda
 61959,Ajunuato,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/ajunuato
 61959,Amengarícuaro,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/amengaricuaro
-61959,Buenavista Tres,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/buenavista-tres
 61959,Buenavista Uno (Buenavista de las Anonas),Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/buenavista-uno-buenavista-de-las-anonas
 61959,El Cuajilote,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-cuajilote
 61959,El Reparo,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-reparo
@@ -87839,6 +87845,7 @@
 61963,San Jerónimo,Pueblo,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/san-jeronimo
 61963,Santa Rosa,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/santa-rosa
 61963,Zirúcuaro,Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/zirucuaro
+61964,Buenavista Tres,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/buenavista-tres
 61964,El Bejuco (Los Bejucos),Rancho,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-bejuco-los-bejucos
 61964,El Pinzán,Ranchería,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/el-pinzan
 61964,Irámuco,Pueblo,Huetamo,Michoacán de Ocampo,,Rural,https://postali.app/mx/michoacan/huetamo/iramuco
@@ -91801,14 +91808,21 @@
 63883,Emiliano Zapata,Colonia,Jala,Nayarit,,Urbano,https://postali.app/mx/nayarit/jala/emiliano-zapata
 63883,Jardines del Llano,Colonia,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/jardines-del-llano
 63883,Los Pinos,Colonia,Jala,Nayarit,,Urbano,https://postali.app/mx/nayarit/jala/los-pinos
+63885,Lindavista,Colonia,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/lindavista
 63885,Los Aguajes,Ejido,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/los-aguajes
 63885,Los Ramírez,Colonia,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/los-ramirez
 63885,Pueblo Nuevo,Pueblo,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/pueblo-nuevo
 63885,Rosa Blanca,Pueblo,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/rosa-blanca
 63885,San Miguel de Buenavista,Colonia,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/san-miguel-de-buenavista
 63886,Cofradía de Juanacatlán,Ejido,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/cofradia-de-juanacatlan
+63886,El Carrizal,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/el-carrizal
 63886,Francisco I. Madero (La Bolsa),Pueblo,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/francisco-i-madero-la-bolsa
+63886,La Cruz,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/la-cruz-63886
+63887,El Charro,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/el-charro
+63887,El Ciruelo,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/el-ciruelo
 63887,Jalpa Grande,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/jalpa-grande
+63887,La Cofradía de Buenos Aires,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/la-cofradia-de-buenos-aires
+63887,San Antonio (Rancho Nuevo),Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/san-antonio-rancho-nuevo
 63890,Jala Centro,Colonia,Jala,Nayarit,Jala,Urbano,https://postali.app/mx/nayarit/jala/jala-centro
 63890,Juan Escutia,Colonia,Jala,Nayarit,Jala,Urbano,https://postali.app/mx/nayarit/jala/juan-escutia
 63890,Ricardo Flores Magón,Colonia,Jala,Nayarit,Jala,Urbano,https://postali.app/mx/nayarit/jala/ricardo-flores-magon
@@ -91824,6 +91838,7 @@
 63895,La Natividad,Colonia,Jala,Nayarit,Jala,Urbano,https://postali.app/mx/nayarit/jala/la-natividad
 63895,La Quinta,Colonia,Jala,Nayarit,Jala,Urbano,https://postali.app/mx/nayarit/jala/la-quinta
 63897,Coapan,Ejido,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/coapan
+63897,El Jaral,Ranchería,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/el-jaral
 63899,Santa Fe,Ejido,Jala,Nayarit,,Rural,https://postali.app/mx/nayarit/jala/santa-fe
 63900,Amequita,Ranchería,Ahuacatlán,Nayarit,,Rural,https://postali.app/mx/nayarit/ahuacatlan/amequita
 63900,La Ciénega,Ranchería,Ahuacatlán,Nayarit,,Rural,https://postali.app/mx/nayarit/ahuacatlan/la-cienega
@@ -94810,6 +94825,7 @@
 66563,Del Valle,Fraccionamiento,El Carmen,Nuevo León,,Rural,https://postali.app/mx/nuevo-leon/el-carmen/del-valle
 66563,Los González,Colonia,El Carmen,Nuevo León,,Rural,https://postali.app/mx/nuevo-leon/el-carmen/los-gonzalez
 66580,Antares,Fraccionamiento,El Carmen,Nuevo León,,Urbano,https://postali.app/mx/nuevo-leon/el-carmen/antares
+66580,Centro Industrial y Desarrollo (CID),Zona industrial,El Carmen,Nuevo León,,Urbano,https://postali.app/mx/nuevo-leon/el-carmen/centro-industrial-y-desarrollo-cid
 66580,El Jaral,Fraccionamiento,El Carmen,Nuevo León,,Urbano,https://postali.app/mx/nuevo-leon/el-carmen/el-jaral-66580
 66580,Parque Industrial STIVA el Jaral,Zona industrial,El Carmen,Nuevo León,,Urbano,https://postali.app/mx/nuevo-leon/el-carmen/parque-industrial-stiva-el-jaral
 66580,Privada Monte Carmelo,Fraccionamiento,El Carmen,Nuevo León,,Urbano,https://postali.app/mx/nuevo-leon/el-carmen/privada-monte-carmelo
@@ -98908,7 +98924,9 @@
 68540,San Miguel,Colonia,Teotitlán de Flores Magón,Oaxaca,Teotitlán de Flores Magón,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/san-miguel
 68540,Teotitlán de Flores Magón Centro,Colonia,Teotitlán de Flores Magón,Oaxaca,Teotitlán de Flores Magón,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/teotitlan-de-flores-magon-centro
 68540,Vázquez Colmenares,Colonia,Teotitlán de Flores Magón,Oaxaca,Teotitlán de Flores Magón,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/vazquez-colmenares
+68542,Cerro Verde,Ranchería,Teotitlán de Flores Magón,Oaxaca,,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/cerro-verde
 68542,San Bernardino,Pueblo,Teotitlán de Flores Magón,Oaxaca,,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/san-bernardino
+68542,Vigastepec,Ranchería,Teotitlán de Flores Magón,Oaxaca,,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/vigastepec
 68543,Ignacio Mejía,Colonia,Teotitlán de Flores Magón,Oaxaca,,Rural,https://postali.app/mx/oaxaca/teotitlan-de-flores-magon/ignacio-mejia
 68544,Ayacuautla,Colonia,Santa María Teopoxco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-teopoxco/ayacuautla
 68544,Guadalupe Victoria,Colonia,Santa María Teopoxco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-teopoxco/guadalupe-victoria
@@ -99098,6 +99116,7 @@
 68584,Soyaltitla,Ranchería,Mazatlán Villa de Flores,Oaxaca,,Rural,https://postali.app/mx/oaxaca/mazatlan-villa-de-flores/soyaltitla
 68585,San Juan de los Cues,Pueblo,San Juan de los Cués,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-de-los-cues/san-juan-de-los-cues
 68588,San Antonio Nopalera,Ranchería,San Juan de los Cués,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-de-los-cues/san-antonio-nopalera
+68590,Buena Vista,Ranchería,Santa María Tecomavaca,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-tecomavaca/buena-vista
 68590,Santa María Tecomavaca,Pueblo,Santa María Tecomavaca,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-tecomavaca/santa-maria-tecomavaca
 68595,Santa María Ixcatlán,Pueblo,Santa María Ixcatlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-ixcatlan/santa-maria-ixcatlan
 68600,Cuicatlán Centro,Colonia,San Juan Bautista Cuicatlán,Oaxaca,,Urbano,https://postali.app/mx/oaxaca/san-juan-bautista-cuicatlan/cuicatlan-centro
@@ -99251,12 +99270,12 @@
 68726,San Gaspar Yagalaxi,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/san-gaspar-yagalaxi
 68727,San Juan Yagila,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/san-juan-yagila
 68727,Santa Cruz Yagavila,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santa-cruz-yagavila
-68727,Santa María Zoogachi,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santa-maria-zoogachi
+68727,Santa María Josaa,Ranchería,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santa-maria-josaa
+68727,Santa María Zoogochi,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santa-maria-zoogochi
 68727,Santiago Teotlasco,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santiago-teotlasco
 68727,Santo Domingo Cacalotepec,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santo-domingo-cacalotepec
 68728,La Luz,Pueblo,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/la-luz
 68728,San Miguel Tiltepec,Ranchería,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/san-miguel-tiltepec
-68728,Santa María Josaa,Ranchería,Ixtlán de Juárez,Oaxaca,,Rural,https://postali.app/mx/oaxaca/ixtlan-de-juarez/santa-maria-josaa
 68730,San Juan Atepec,Pueblo,San Juan Atepec,Oaxaca,,Urbano,https://postali.app/mx/oaxaca/san-juan-atepec/san-juan-atepec
 68734,San Pedro Yaneri,Pueblo,San Pedro Yaneri,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-yaneri/san-pedro-yaneri
 68735,San Juan Tepanzacolco,Ranchería,San Pedro Yaneri,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-yaneri/san-juan-tepanzacolco
@@ -99413,6 +99432,7 @@
 68965,Bella Vista,Ranchería,Santiago Yaveo,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-yaveo/bella-vista
 68970,Dolores Hidalgo,Pueblo,Santiago Yaveo,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-yaveo/dolores-hidalgo
 68980,San Juan Petlapa,Pueblo,San Juan Petlapa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-petlapa/san-juan-petlapa
+68983,San Felipe el Mirador,Ranchería,San Juan Petlapa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-petlapa/san-felipe-el-mirador
 68986,Santa María Lovani,Pueblo,San Juan Petlapa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-petlapa/santa-maria-lovani
 68987,San Juan Toavela,Ranchería,San Juan Petlapa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-petlapa/san-juan-toavela
 68987,Santa Isabel Cajonos,Ranchería,San Juan Petlapa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-petlapa/santa-isabel-cajonos
@@ -99607,16 +99627,16 @@
 69105,San Bartolo Salinas,Pueblo,Santiago Tamazola,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tamazola/san-bartolo-salinas
 69106,San José Zocoteaca de Bravo,Pueblo,Santiago Tamazola,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-tamazola/san-jose-zocoteaca-de-bravo
 69110,San Juan Cieneguilla,Pueblo,San Juan Cieneguilla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-cieneguilla/san-juan-cieneguilla
+69120,Cerro los Cuates,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/cerro-los-cuates
+69120,El Naranjo,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/el-naranjo
+69120,El Palmón Largo,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/el-palmon-largo
 69120,Falda del Tepeyac,Colonia,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/falda-del-tepeyac
+69120,La Soledad,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/la-soledad
 69120,Paraje la Cruz Blanca,Rancho,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/paraje-la-cruz-blanca
+69120,San Isidro,Barrio,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/san-isidro
 69120,San Miguel Hidalgo,Colonia,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/san-miguel-hidalgo
 69120,Zapotitlan Lagunas,Pueblo,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/zapotitlan-lagunas
-69123,Cerro los Cuates,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/cerro-los-cuates
-69123,El Naranjo,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/el-naranjo
-69123,El Palmón Largo,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/el-palmon-largo
 69123,Guadalupe Buenos Aires,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/guadalupe-buenos-aires
-69123,La Soledad,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/la-soledad
-69123,San Isidro,Barrio,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/san-isidro
 69123,San Pedro Cuaxoxocatla,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/san-pedro-cuaxoxocatla
 69124,Santa Cruz Vista Hermosa,Ranchería,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/santa-cruz-vista-hermosa
 69126,Guadalupe del Recreo,Pueblo,Zapotitlán Lagunas,Oaxaca,,Rural,https://postali.app/mx/oaxaca/zapotitlan-lagunas/guadalupe-del-recreo
@@ -99639,7 +99659,10 @@
 69180,San Mateo Nejapam,Pueblo,San Mateo Nejápam,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-mateo-nejapam/san-mateo-nejapam
 69183,Santo Domingo Hidalgo,Ejido,San Mateo Nejápam,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-mateo-nejapam/santo-domingo-hidalgo
 69190,San Juan Bautista Tlachichilco,Pueblo,San Juan Bautista Tlachichilco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-bautista-tlachichilco/san-juan-bautista-tlachichilco
+69192,Agua Escondida,Ranchería,San Juan Bautista Tlachichilco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-bautista-tlachichilco/agua-escondida
 69193,Santa Bárbara Huacapa,Ranchería,San Juan Bautista Tlachichilco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-bautista-tlachichilco/santa-barbara-huacapa
+69194,Guadalupe la Libertad,Ranchería,San Juan Bautista Tlachichilco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-bautista-tlachichilco/guadalupe-la-libertad
+69195,Santiago Guadalupe,Ranchería,San Juan Bautista Tlachichilco,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-bautista-tlachichilco/santiago-guadalupe
 69200,El Perú,Barrio,Tezoatlán de Segura y Luna,Oaxaca,,Rural,https://postali.app/mx/oaxaca/tezoatlan-de-segura-y-luna/el-peru
 69200,El Refugio,Barrio,Tezoatlán de Segura y Luna,Oaxaca,,Rural,https://postali.app/mx/oaxaca/tezoatlan-de-segura-y-luna/el-refugio
 69200,El Rosario,Barrio,Tezoatlán de Segura y Luna,Oaxaca,,Rural,https://postali.app/mx/oaxaca/tezoatlan-de-segura-y-luna/el-rosario
@@ -99933,6 +99956,7 @@
 69608,San Miguel Adéquez (Adequés),Ranchería,Asunción Nochixtlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/asuncion-nochixtlan/san-miguel-adequez-adeques
 69608,San Pedro Quilitongo,Ranchería,Asunción Nochixtlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/asuncion-nochixtlan/san-pedro-quilitongo
 69608,Santa Catarina Adequez,Ranchería,Asunción Nochixtlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/asuncion-nochixtlan/santa-catarina-adequez
+69608,Santiago Camotlán,Ranchería,Asunción Nochixtlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/asuncion-nochixtlan/santiago-camotlan
 69609,San Andrés Sachio,Ranchería,Asunción Nochixtlán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/asuncion-nochixtlan/san-andres-sachio
 69610,San Miguel Huautla,Pueblo,San Miguel Huautla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-miguel-huautla/san-miguel-huautla
 69610,Tierra Blanca,Ranchería,San Miguel Huautla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-miguel-huautla/tierra-blanca
@@ -100402,14 +100426,18 @@
 69891,Santa Cruz,Colonia,Santa María Yosoyúa,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santa-maria-yosoyua/santa-cruz
 69895,San Juan Teita,Pueblo,San Juan Teita,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-juan-teita/san-juan-teita
 69900,El Nogal,Colonia,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/el-nogal
+69900,El Rosario,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/el-rosario
 69900,Magdalena Jaltepec,Pueblo,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/magdalena-jaltepec
+69900,San Isidro,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/san-isidro
 69901,Hidalgo,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/hidalgo
+69901,Linda Vista,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/linda-vista
 69901,Santiago Buenavista,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/santiago-buenavista
 69902,La Unión,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/la-union
 69903,Santa Cruz Mitlatongo,Pueblo,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/santa-cruz-mitlatongo
 69907,San Miguel,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/san-miguel
 69908,Morelos,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/morelos
 69909,El Venado,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/el-venado
+69909,Guadalupe Victoria,Ranchería,Magdalena Jaltepec,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-jaltepec/guadalupe-victoria
 69910,Magdalena Yodocono de Porfirio Díaz,Pueblo,Magdalena Yodocono de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-yodocono-de-porfirio-diaz/magdalena-yodocono-de-porfirio-diaz
 69912,La Unión,Colonia,Magdalena Yodocono de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-yodocono-de-porfirio-diaz/la-union
 69912,Santa Cruz Yodocono,Pueblo,Magdalena Yodocono de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/magdalena-yodocono-de-porfirio-diaz/santa-cruz-yodocono
@@ -101626,9 +101654,11 @@
 70800,El Tunillo,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-tunillo
 70800,La Soledad,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/la-soledad
 70800,Mengoli de Morelos,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/mengoli-de-morelos
+70800,Palo Grande,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/palo-grande
 70800,San Felipe Yegachín,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-felipe-yegachin
 70800,San José Llano Grande,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-jose-llano-grande
 70800,San Pedro Amatlan,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-pedro-amatlan
+70800,Santa Cruz Monjas,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-cruz-monjas
 70802,Agua de Sol,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/agua-de-sol
 70802,El Bejuco,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-bejuco
 70802,El Ocote,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-ocote
@@ -101641,13 +101671,8 @@
 70802,San Guillermo,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-guillermo
 70802,San Pedro Coatlan,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-pedro-coatlan
 70802,Santa Catalina Coatlán,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-catalina-coatlan
-70803,Cerro Gordo,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/cerro-gordo
-70803,Dolores,Barrio,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/dolores
 70803,El Gueche,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-gueche
-70803,El Zapote,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-zapote
-70803,San Miguel Yogovana,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-miguel-yogovana
 70803,Santa Catarina Roatina,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-catarina-roatina
-70803,Santa Cruz Monjas,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-cruz-monjas
 70805,13 de Septiembre,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/13-de-septiembre
 70805,14 de Febrero,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/14-de-febrero
 70805,20 de Noviembre,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/20-de-noviembre
@@ -101659,14 +101684,17 @@
 70805,Aurora,Fraccionamiento,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/aurora
 70805,Benito Juárez,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/benito-juarez
 70805,Cañada Dolores,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/canada-dolores
+70805,Cerro Gordo,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/cerro-gordo
 70805,Chico,Barrio,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/chico
 70805,Del Higo,Barrio,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/del-higo
 70805,Deportiva,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/deportiva
 70805,Dolores,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/dolores-70805
+70805,Dolores,Barrio,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/dolores
 70805,El Bado,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-bado
 70805,El Fresno,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-fresno
 70805,El Gueche,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-gueche-70805
 70805,El Paraíso,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-paraiso
+70805,El Zapote,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/el-zapote
 70805,Emiliano Zapata,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/emiliano-zapata
 70805,Feliciano García,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/feliciano-garcia
 70805,Hidalgo Mezquites,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/hidalgo-mezquites
@@ -101695,6 +101723,7 @@
 70805,San Luis Rey,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-luis-rey
 70805,San Martín Caballero,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-martin-caballero
 70805,San Miguel,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-miguel
+70805,San Miguel Yogovana,Ranchería,Miahuatlán de Porfirio Díaz,Oaxaca,,Rural,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/san-miguel-yogovana
 70805,Santa Cecilia,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-cecilia
 70805,Santa Cruz,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-cruz
 70805,Santa Ines,Colonia,Miahuatlán de Porfirio Díaz,Oaxaca,Miahuatlán de Porfirio Díaz,Urbano,https://postali.app/mx/oaxaca/miahuatlan-de-porfirio-diaz/santa-ines
@@ -104344,15 +104373,15 @@
 71737,El Coyul,Ranchería,Santiago Ixtayutla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-ixtayutla/el-coyul
 71737,El Naranjo,Ranchería,Santiago Ixtayutla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-ixtayutla/el-naranjo
 71737,Villa Nueva,Ranchería,Santiago Ixtayutla,Oaxaca,,Rural,https://postali.app/mx/oaxaca/santiago-ixtayutla/villa-nueva
+71740,Los Marcelos,Colonia,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/los-marcelos
 71740,San Pedro Jicayán,Pueblo,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-pedro-jicayan
 71741,La Hierba Santa,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/la-hierba-santa
 71741,San Juan Jicayán,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-juan-jicayan
 71742,Agua Dulce,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/agua-dulce
-71743,Los Marcelo (Colonia los Marcelo),Colonia,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/los-marcelo-colonia-los-marcelo
+71742,San Marcos el Coyul,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-marcos-el-coyul
 71743,Santiago Jicayán,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/santiago-jicayan
 71744,Chuparrosa,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/chuparrosa
 71744,San José Yutatuyaa,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-jose-yutatuyaa
-71747,San Marcos el Coyul,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/san-marcos-el-coyul
 71747,Yuntandayu,Ranchería,San Pedro Jicayán,Oaxaca,,Rural,https://postali.app/mx/oaxaca/san-pedro-jicayan/yuntandayu
 71750,Chiminitió,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/chiminitio
 71750,Hierba Santa,Ranchería,Pinotepa de Don Luis,Oaxaca,,Rural,https://postali.app/mx/oaxaca/pinotepa-de-don-luis/hierba-santa
@@ -115895,6 +115924,7 @@
 78143,Tercera Grande,Colonia,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/tercera-grande
 78143,Terremoto,Colonia,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/terremoto
 78143,Tres Cantos,Fraccionamiento,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/tres-cantos
+78143,Villa del Olivo,Fraccionamiento,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/villa-del-olivo
 78143,Villakano,Fraccionamiento,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/villakano
 78143,Villas de la Victoria,Fraccionamiento,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/villas-de-la-victoria
 78143,Villas de San José,Fraccionamiento,San Luis Potosí,San Luis Potosí,San Luis Potosí,Urbano,https://postali.app/mx/san-luis-potosi/san-luis-potosi/villas-de-san-jose
@@ -121769,6 +121799,7 @@
 79950,Cuartel IV,Colonia,San Martín Chalchicuautla,San Luis Potosí,,Urbano,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/cuartel-iv
 79950,El Carrizo,Ejido,San Martín Chalchicuautla,San Luis Potosí,,Rural,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/el-carrizo
 79950,Escuatitla,Ranchería,San Martín Chalchicuautla,San Luis Potosí,,Rural,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/escuatitla
+79950,La Ceibita,Rancho,San Martín Chalchicuautla,San Luis Potosí,,Urbano,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/la-ceibita
 79950,La Labor,Barrio,San Martín Chalchicuautla,San Luis Potosí,,Urbano,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/la-labor
 79950,Ocuiltzapoyo,Ranchería,San Martín Chalchicuautla,San Luis Potosí,,Rural,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/ocuiltzapoyo
 79950,San Martín Chalchicuautla,Colonia,San Martín Chalchicuautla,San Luis Potosí,,Rural,https://postali.app/mx/san-luis-potosi/san-martin-chalchicuautla/san-martin-chalchicuautla
@@ -126862,6 +126893,7 @@
 83118,Tumacacori,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/tumacacori
 83118,Valle Natura,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/valle-natura
 83118,Villa del Real,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/villa-del-real
+83118,Villa Nova,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/villa-nova
 83118,Villa Verde,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/villa-verde
 83118,Villas de Turin,Fraccionamiento,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/villas-de-turin
 83120,H Ayuntamiento,Colonia,Hermosillo,Sonora,Hermosillo,Urbano,https://postali.app/mx/sonora/hermosillo/h-ayuntamiento
@@ -134426,6 +134458,7 @@
 85506,Las Conchas II,Fraccionamiento,Guaymas,Sonora,,Urbano,https://postali.app/mx/sonora/guaymas/las-conchas-ii
 85506,Loma Bonita,Fraccionamiento,Guaymas,Sonora,,Urbano,https://postali.app/mx/sonora/guaymas/loma-bonita-85506
 85506,Loma del Mar,Colonia,Guaymas,Sonora,,Rural,https://postali.app/mx/sonora/guaymas/loma-del-mar
+85506,Lomas Altas del Pedregal,Condominio,Guaymas,Sonora,,Urbano,https://postali.app/mx/sonora/guaymas/lomas-altas-del-pedregal
 85506,Lomas de San Carlos,Colonia,Guaymas,Sonora,,Rural,https://postali.app/mx/sonora/guaymas/lomas-de-san-carlos
 85506,Lomas del Mar,Fraccionamiento,Guaymas,Sonora,,Rural,https://postali.app/mx/sonora/guaymas/lomas-del-mar
 85506,Los Arcos,Colonia,Guaymas,Sonora,,Rural,https://postali.app/mx/sonora/guaymas/los-arcos
@@ -140106,9 +140139,9 @@
 88170,Los Cántaros,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/los-cantaros
 88170,Parque Industrial Longoria,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-industrial-longoria
 88170,Parque Industrial Longoria,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-industrial-longoria-88170
-88175,América,Fraccionamiento,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/america
 88176,Ejido el Bayito,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/ejido-el-bayito
 88176,El Francés y Buenos Aires,Rancho,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/el-frances-y-buenos-aires
+88176,La Cruz,Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/la-cruz
 88176,María Luisa,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/maria-luisa
 88176,Recinto Fiscal,Equipamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/recinto-fiscal
 88176,Unión del Recuerdo,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/union-del-recuerdo
@@ -140184,7 +140217,6 @@
 88276,Edén Country Villas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/eden-country-villas
 88276,Gran Boulevard,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/gran-boulevard
 88276,Valle Real,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/valle-real
-88276,Vista Hermosa,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/vista-hermosa-88276
 88277,Jardines de la Hacienda,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/jardines-de-la-hacienda
 88277,Las Viñas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/las-vinas
 88277,Parque Módulo Industrial Américas,Zona industrial,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/parque-modulo-industrial-americas
@@ -140242,6 +140274,7 @@
 88290,Villas del Lago,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/villas-del-lago
 88290,Villas del Sol,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/villas-del-sol
 88290,Viviendas Unidas,Fraccionamiento,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/viviendas-unidas
+88292,América,Fraccionamiento,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/america
 88293,América 1,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/america-1
 88293,América 14,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/america-14
 88293,El Caporal,Colonia,Nuevo Laredo,Tamaulipas,Nuevo Laredo,Urbano,https://postali.app/mx/tamaulipas/nuevo-laredo/el-caporal
@@ -140330,7 +140363,6 @@
 88340,Arcabuz,Pueblo,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/arcabuz
 88346,San Antonio Reyna,Ranchería,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/san-antonio-reyna
 88349,El Ranchito (Cerro Azul),Ranchería,Miguel Alemán,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/miguel-aleman/el-ranchito-cerro-azul
-88350,La Cruz,Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/la-cruz
 88350,Miguel Alemán (El Carrizo),Ejido,Nuevo Laredo,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/nuevo-laredo/miguel-aleman-el-carrizo
 88370,Nueva Ciudad Guerrero Centro,Colonia,Guerrero,Tamaulipas,Nueva Ciudad Guerrero,Rural,https://postali.app/mx/tamaulipas/guerrero/nueva-ciudad-guerrero-centro
 88372,Hidalgo,Colonia,Guerrero,Tamaulipas,Nueva Ciudad Guerrero,Rural,https://postali.app/mx/tamaulipas/guerrero/hidalgo
@@ -140715,8 +140747,8 @@
 88780,Villas del Palmar,Fraccionamiento,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/villas-del-palmar
 88780,Villas del Parque,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/villas-del-parque
 88783,El Guerreño,Ejido,Reynosa,Tamaulipas,,Rural,https://postali.app/mx/tamaulipas/reynosa/el-guerreno
+88783,Industrial Verde,Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/industrial-verde
 88783,Parque Industrial El Puente (Manimex),Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/parque-industrial-el-puente-manimex
-88783,Parque Industrial Prologis Park Bridge,Zona industrial,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/parque-industrial-prologis-park-bridge
 88783,Puente Nuevo,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/puente-nuevo
 88784,15 de Enero,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/15-de-enero
 88784,Margarita Maza de Juárez,Colonia,Reynosa,Tamaulipas,Reynosa,Urbano,https://postali.app/mx/tamaulipas/reynosa/margarita-maza-de-juarez
@@ -145040,11 +145072,12 @@
 92039,El Chachalaco,Colonia,Pueblo Viejo,Veracruz de Ignacio de la Llave,,Urbano,https://postali.app/mx/veracruz/pueblo-viejo/el-chachalaco
 92039,Primero de Mayo (Los Mangos),Colonia,Pueblo Viejo,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/pueblo-viejo/primero-de-mayo-los-mangos
 92040,Cabo Rojo (Novillos) [Ganadera],Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/cabo-rojo-novillos-ganadera
-92042,El Jobo (Escribano),Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/el-jobo-escribano
 92043,Alto de la Zapupera,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/alto-de-la-zapupera
 92043,El Coyolito,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/el-coyolito
+92043,El Jobo (Escribano),Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/el-jobo-escribano
 92043,Garrapatas,Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/garrapatas
 92043,Garrapatas Kilómetro Ochenta y Dos,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/garrapatas-kilometro-ochenta-y-dos
+92043,Kilómetro Cien,Pueblo,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/kilometro-cien
 92043,Kilómetro Ochenta,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/kilometro-ochenta
 92043,Kilómetro Setenta y Cinco,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/kilometro-setenta-y-cinco
 92043,Kilómetro Setenta y Nueve,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/kilometro-setenta-y-nueve
@@ -145054,7 +145087,7 @@
 92043,Las Chacas,Pueblo,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/las-chacas
 92043,Llano de Bustos,Pueblo,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/llano-de-bustos
 92043,Punta de Bustos,Colonia,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/punta-de-bustos
-92044,Kilómetro Cien,Pueblo,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/kilometro-cien
+92043,Quintas San Javier,Fraccionamiento,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/quintas-san-javier
 92045,Topila,Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/topila
 92047,Coyoles,Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/coyoles
 92047,San Lorenzo,Ranchería,Tampico Alto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tampico-alto/san-lorenzo
@@ -147501,6 +147534,7 @@
 93650,José López Portillo,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/jose-lopez-portillo
 93650,La Floresta,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/la-floresta
 93650,La Gallera,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/la-gallera
+93650,La Lagunilla,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/la-lagunilla
 93650,La Quinta,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/la-quinta
 93650,Las Américas,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/las-americas
 93650,Lomas de La Cabaña,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Rural,https://postali.app/mx/veracruz/tlapacoyan/lomas-de-la-cabana
@@ -147519,6 +147553,7 @@
 93650,Tlacualoyan,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/tlacualoyan
 93650,Tlapacoyan Centro,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Rural,https://postali.app/mx/veracruz/tlapacoyan/tlapacoyan-centro
 93650,Vicente Guerrero,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/vicente-guerrero
+93650,Villa Rica,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/villa-rica
 93650,Vista Hermosa,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,Tlapacoyan,Urbano,https://postali.app/mx/veracruz/tlapacoyan/vista-hermosa
 93653,Agua Santa,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/agua-santa
 93653,Buena Vista,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/buena-vista
@@ -147544,7 +147579,6 @@
 93654,Los Álamos,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/los-alamos
 93654,Piedra Pinta,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/piedra-pinta
 93654,San Gabino,Ranchería,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/san-gabino
-93654,Santa Consuelo,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/santa-consuelo
 93654,Vega Chica,Ranchería,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/vega-chica
 93655,Arroyo de Piedra,Ranchería,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/arroyo-de-piedra
 93655,Arroyo Piedra,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/arroyo-piedra
@@ -147571,7 +147605,7 @@
 93656,Filipinas,Colonia,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/filipinas
 93656,Frijolares,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/frijolares
 93656,La Palmilla,Pueblo,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/la-palmilla
-93657,La Lagunilla,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/la-lagunilla
+93656,Santa Consuelo,Rancho,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/santa-consuelo
 93657,Tomata,Ranchería,Tlapacoyan,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/tlapacoyan/tomata
 93660,Ahuacatán,Pueblo,Jalacingo,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/jalacingo/ahuacatan
 93660,Cuauhtamingo,Pueblo,Jalacingo,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/jalacingo/cuauhtamingo
@@ -149212,6 +149246,7 @@
 94462,Dos Arroyos,Colonia,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Rural,https://postali.app/mx/veracruz/ixtaczoquitlan/dos-arroyos
 94462,Fernando Gutiérrez Barrios,Colonia,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Urbano,https://postali.app/mx/veracruz/ixtaczoquitlan/fernando-gutierrez-barrios
 94462,Lagunilla,Colonia,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Rural,https://postali.app/mx/veracruz/ixtaczoquitlan/lagunilla
+94462,Las Arboledas,Colonia,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Rural,https://postali.app/mx/veracruz/ixtaczoquitlan/las-arboledas
 94462,Lomas Altas,Colonia,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Urbano,https://postali.app/mx/veracruz/ixtaczoquitlan/lomas-altas
 94462,Potrerillo 1,Unidad habitacional,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Urbano,https://postali.app/mx/veracruz/ixtaczoquitlan/potrerillo-1
 94462,Potrerillo 2,Unidad habitacional,Ixtaczoquitlán,Veracruz de Ignacio de la Llave,Ixtaczoquitlán,Urbano,https://postali.app/mx/veracruz/ixtaczoquitlan/potrerillo-2
@@ -150065,6 +150100,7 @@
 94900,Ejidal,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Urbano,https://postali.app/mx/veracruz/omealca/ejidal
 94900,El Callejón,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/omealca/el-callejon
 94900,El Jobo,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/omealca/el-jobo
+94900,El Tamarindo,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Urbano,https://postali.app/mx/veracruz/omealca/el-tamarindo
 94900,Guadalupe,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/omealca/guadalupe
 94900,Independencia,Colonia,Omealca,Veracruz de Ignacio de la Llave,,Urbano,https://postali.app/mx/veracruz/omealca/independencia
 94900,Kilómetro G. Veintinueve,Ranchería,Omealca,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/omealca/kilometro-g-veintinueve
@@ -150293,6 +150329,7 @@
 94960,El Platanar,Colonia,Atoyac,Veracruz de Ignacio de la Llave,Atoyac,Rural,https://postali.app/mx/veracruz/atoyac/el-platanar
 94960,El Túnel,Colonia,Atoyac,Veracruz de Ignacio de la Llave,Atoyac,Urbano,https://postali.app/mx/veracruz/atoyac/el-tunel
 94960,La Lagunilla,Colonia,Atoyac,Veracruz de Ignacio de la Llave,Atoyac,Rural,https://postali.app/mx/veracruz/atoyac/la-lagunilla
+94960,Las Flores,Colonia,Atoyac,Veracruz de Ignacio de la Llave,Atoyac,Rural,https://postali.app/mx/veracruz/atoyac/las-flores
 94960,Playa Bella,Colonia,Atoyac,Veracruz de Ignacio de la Llave,Atoyac,Rural,https://postali.app/mx/veracruz/atoyac/playa-bella
 94964,20 de Noviembre,Colonia,Atoyac,Veracruz de Ignacio de la Llave,General Miguel Alemán (Potrero Nuevo),Urbano,https://postali.app/mx/veracruz/atoyac/20-de-noviembre
 94964,Chamizal,Colonia,Atoyac,Veracruz de Ignacio de la Llave,General Miguel Alemán (Potrero Nuevo),Rural,https://postali.app/mx/veracruz/atoyac/chamizal
@@ -150515,6 +150552,7 @@
 94984,Loma Tigra (Mata la Tigra),Rancho,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/loma-tigra-mata-la-tigra
 94984,Paso del Potro,Ranchería,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/paso-del-potro
 94984,Pica Pica,Ranchería,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/pica-pica
+94984,Rincón las Limas,Rancho,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/rincon-las-limas
 94985,El Espinal,Ranchería,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/el-espinal
 94985,La Leona,Ranchería,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/la-leona
 94985,La Providencia,Rancho,Carrillo Puerto,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/carrillo-puerto/la-providencia
@@ -150625,6 +150663,7 @@
 94997,Las Lomitas,Ranchería,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/las-lomitas
 94997,Loma del Gallo,Ranchería,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/loma-del-gallo
 94997,Los Carriles,Ranchería,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/los-carriles
+94997,Mata Ciruelo,Rancho,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/mata-ciruelo
 94997,Mundo Nuevo,Colonia,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/mundo-nuevo
 94997,Paso Espuela,Rancho,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/paso-espuela
 94997,Paso Faisán,Ranchería,Cotaxtla,Veracruz de Ignacio de la Llave,,Rural,https://postali.app/mx/veracruz/cotaxtla/paso-faisan
@@ -156612,29 +156651,32 @@
 97915,Cantamayec,Pueblo,Cantamayec,Yucatán,,Rural,https://postali.app/mx/yucatan/cantamayec/cantamayec
 97917,Nenela,Pueblo,Cantamayec,Yucatán,,Rural,https://postali.app/mx/yucatan/cantamayec/nenela
 97918,Cholul,Pueblo,Cantamayec,Yucatán,,Rural,https://postali.app/mx/yucatan/cantamayec/cholul
+97920,Cacalchén,Rancho,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cacalchen
 97920,Yaxcaba,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/yaxcaba
-97922,Mexil,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/mexil
+97922,X-Mexil,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/x-mexil
 97922,Yokdzonot,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/yokdzonot
-97923,Cenote Xtohil,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cenote-xtohil
 97923,Libre Unión,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/libre-union
 97924,Cenote Aban,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cenote-aban
 97924,Chimay,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/chimay
+97924,Cipché,Ranchería,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cipche
 97924,Popola,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/popola
 97924,San Marcos,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/san-marcos
+97924,Xlapak,Colonia,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/xlapak
 97924,Yaxunah,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/yaxunah
-97924,Z.A. Yaxuna,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/z-a-yaxuna
+97924,Zona Arqueológica Yaxunah,Equipamiento,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/zona-arqueologica-yaxunah
 97925,Huechen Balam,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/huechen-balam
 97925,Kancabdzonot,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/kancabdzonot
-97925,Sahcabá,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/sahcaba
 97925,San Pedro,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/san-pedro
 97925,Santa Maria,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/santa-maria
 97925,Tiholop,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/tiholop
 97925,Yokdzonot-Hú,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/yokdzonot-hu
-97926,Cacalchen,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cacalchen
 97926,Canakom,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/canakom
+97927,Cisteil,Colonia,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cisteil
+97927,Sahcabá,Ranchería,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/sahcaba
 97927,Tahdzibichen,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/tahdzibichen
 97927,Tixcacaltuyub,Pueblo,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/tixcacaltuyub
-97929,Cipché,Rancho,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/cipche
+97927,X-Pom,Ranchería,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/x-pom
+97927,Xtojil,Ranchería,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/xtojil
 97929,Tinuncah,Ranchería,Yaxcabá,Yucatán,,Rural,https://postali.app/mx/yucatan/yaxcaba/tinuncah
 97930,3 Cruces,Colonia,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/3-cruces
 97930,Barrio Pobre,Colonia,Peto,Yucatán,,Rural,https://postali.app/mx/yucatan/peto/barrio-pobre
